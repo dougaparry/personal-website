@@ -24,7 +24,8 @@ has <- function(p, pattern)
   any(grepl(pattern, read_utf8(file.path(out, p)), fixed = TRUE, useBytes = TRUE))
 
 primer <- file.path("esm-primer", list.files(file.path(out, "esm-primer"), "\\.html$"))
-pages  <- c(list.files(out, "\\.html$"), primer)
+research <- file.path("research", list.files(file.path(out, "research"), "\\.html$"))
+pages  <- c(list.files(out, "\\.html$"), research, primer)
 
 # Keep in step with the snippet under include-in-header in _quarto.yml.
 counter <- paste0('<script data-goatcounter="https://dougaparry.goatcounter.com/count" ',

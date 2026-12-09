@@ -1,0 +1,79 @@
+---
+title: "Do digital media change how willing we are to make an effort?"
+description-meta: "A framework proposing that digital media may affect cognition mainly by changing how we value mental effort, rather than by reducing our capacity."
+author: ["Wisnu Wiradhany", "Douglas Parry", "Jaan Aru"]
+date: 2026-07-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "An effort recalibration framework for digital media use and cognition"
+  container-title: "Nature Human Behaviour"
+  volume: 10
+  issue: 8
+  page: "1421-1430"
+  doi: 10.1038/s41562-026-02500-w
+  url: https://doi.org/10.1038/s41562-026-02500-w
+google-scholar: true
+---
+
+A theoretical paper (Perspective) in *Nature Human Behaviour*.
+
+## Overview
+
+Concern about digital media often assumes that they wear down our ability to
+think and concentrate. Research on this question remains largely inconclusive.
+We propose a different explanation: frequent use of easy, immediately rewarding
+media may change how we weigh the cost of mental effort, and so what we choose
+to spend effort on.
+
+## The main arguments
+
+- **Willingness rather than capacity.** Our ability to concentrate may stay
+  intact while we become less inclined to use it on demanding tasks.
+- **A gradual shift.** Repeatedly choosing low-effort, rewarding options may
+  make effortful ones, such as studying, feel more costly, particularly early
+  on, when their rewards are slow to arrive.
+- **Why laboratory studies may show little.** People can often raise their effort
+  for a test, which could hide patterns that appear in everyday life.
+- **People are active users.** The framework allows for both purposeful and
+  habitual use, and does not treat all media use as harmful.
+
+## What it means
+
+If the framework is right, interventions should help people notice habit loops
+and manage their effort, rather than rely only on abstaining. Design features
+that add some meaningful friction, such as prompts to set an intention or breaks
+in automatic scrolling, are also worth testing.
+
+## Limitations
+
+This is a framework, not a test of it. Its central claim, that repeated low-effort
+rewards shift how effort is valued, has not yet been established. The paper sets
+out experiments, experience sampling and longitudinal studies that could support
+or refute it. It may apply more to media built around speed and continuous
+engagement, and may vary with age, context and individual differences.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1038/s41562-026-02500-w)
+
+## Abstract
+
+The ubiquity of digital media has sparked widespread debate over their potential
+effects on our cognition, often centred on concerns about declining cognitive
+capacity. We propose a framework in which digital media use may influence
+cognition mainly by recalibrating how effort is valued and allocated. Platforms
+engineered for minimal friction and immediate reward can reinforce habit loops
+that bias cost–benefit computations, making low-effort digital activities feel
+more valuable than cognitively demanding tasks such as focused work. Over time,
+this recalibration of effort valuation may shift effort allocation tendencies
+towards exploration rather than the sustained exploitation required for mastery
+and durable knowledge acquisition. We outline an interdisciplinary research agenda
+that integrates experimental, neurobiological and longitudinal approaches to
+empirically test this effort recalibration framework and shift the focus from
+whether digital media harm cognition to whether and how they reshape our
+willingness to invest effort in everyday life.
+
+## Citation
+
+Wiradhany, W., Parry, D., & Aru, J. (2026). An effort recalibration framework for digital media use and cognition. *Nature Human Behaviour, 10*(8), 1421–1430. <https://doi.org/10.1038/s41562-026-02500-w>

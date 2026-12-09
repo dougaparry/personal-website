@@ -1,0 +1,76 @@
+---
+title: "Can augmented reality shield learners from distraction?"
+description-meta: "In an experiment with 32 students, augmented reality made distractions feel less intrusive but did not protect vocabulary learning from them."
+author: ["Klen Čopič Pucihar", "Karolina Trajkovska", "Maheshya Weerasinghe", "Ali Waqas", "Douglas A. Parry", "Daniel B. le Roux", "Matjaž Kljun"]
+date: 2026-03-04
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Can Immersion Protect us From Distraction? The Impact of Real-World Distractions on Learning in Augmented Reality"
+  container-title: "International Journal of Human–Computer Interaction"
+  volume: 42
+  issue: 22
+  page: "19426-19446"
+  doi: 10.1080/10447318.2026.2633224
+  url: https://doi.org/10.1080/10447318.2026.2633224
+google-scholar: true
+---
+
+An experiment in the *International Journal of Human–Computer Interaction*.
+
+## Overview
+
+Augmented reality is often described as immersive, which might help people ignore
+what is going on around them. Thirty-two students learned Japanese words using
+either an augmented reality headset or a tablet, once in quiet and once with a
+phone call, notification sounds and keyboard typing nearby.
+
+## Key findings
+
+- **Distraction hurt learning.** Immediate recall averaged 79% without
+  distractions and 62% with them.
+- **The headset felt less distracting.** Its users reported fewer disruptions and
+  remembered less of the overheard conversation (23% against 33%).
+- **But it did not protect learning.** Recall fell from 81% to 58% with the
+  headset, and from 76% to 66% with the tablet.
+- **No clear benefit for the easily distracted.** Effort and workload were not
+  reduced either.
+
+## What it means
+
+Feeling less distracted is not the same as learning better. Placing digital labels
+on real objects was not, on its own, enough to protect learners. Systems built to
+do that may need to block or filter more of the surroundings.
+
+## Limitations
+
+The study was small and sensitive mainly to large effects. The headset relied on
+unfamiliar hand gestures and had tracking problems, while the tablet used familiar
+touch controls. Self-reported sense of presence did not differ significantly
+between the two, and the results concern one kind of learning task.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1080/10447318.2026.2633224)
+- [Data and analysis scripts](https://gitlab.com/hicuplab/distraction-ar)
+
+## Abstract
+
+While many digital distractions can be managed, real-world interruptions, such as
+phone calls, notifications, and office noise, are harder to control and can harm
+productivity, well-being, and learning. Mixed reality systems like Augmented
+Reality (AR) are often described as immersive, a property which might protect
+users from such disruptions. We tested this assumption by comparing a
+head-mounted AR interface that overlays digital annotations on physical objects
+with a traditional flat screen during vocabulary learning under common office
+distractions. In a user study (n = 32), AR users reported feeling less distracted
+and recalled less task-irrelevant information, but their learning performance did
+not improve. Instead, distraction-related performance decline was greater in AR.
+Physiological and self-report measures showed no reduction in effort or workload,
+and participants with higher auditory distractibility did not benefit. Overall, AR
+annotation alone may not sufficiently shield learners from real-world
+distractions, motivating new design approaches.
+
+## Citation
+
+Čopič Pucihar, K., Trajkovska, K., Weerasinghe, M., Waqas, A., Parry, D. A., le Roux, D. B., & Kljun, M. (2026). Can immersion protect us from distraction? The impact of real-world distractions on learning in augmented reality. *International Journal of Human–Computer Interaction, 42*(22), 19426–19446. <https://doi.org/10.1080/10447318.2026.2633224>

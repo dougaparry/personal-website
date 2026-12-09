@@ -1,0 +1,79 @@
+---
+title: "How do adults actually use their smartphones over a day?"
+description-meta: "Logs, data donations and experience sampling from 1,797 German adults show how often, how long, where and why people use their smartphones."
+author: ["Roland Toth", "Douglas Parry", "Martin Emmer"]
+date: 2025-10-10
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "From Screen Time to Daily Rhythms: A Mixed Methods Study of Smartphone Use Among German Adults"
+  container-title: "Journal of Quantitative Description: Digital Media"
+  volume: 5
+  page: "1-63"
+  doi: 10.51685/jqd.2025.019
+  url: https://doi.org/10.51685/jqd.2025.019
+google-scholar: true
+---
+
+A descriptive study in the *Journal of Quantitative Description: Digital Media*.
+
+## Overview
+
+"Screen time" says little about how people use their phones. We combined Android
+usage logs, screen time reports donated by iPhone users, and short surveys sent
+during the day, from 1,797 German adults.
+
+## Key findings
+
+- **Frequent pickups.** The typical participant picked up their phone about 58
+  times and used it for about four hours a day.
+- **Short episodes.** On Android, a typical session lasted a little over six
+  minutes, and a typical stretch in one app about 90 seconds.
+- **A daily rhythm.** Sessions were shorter during the day and longer late at
+  night and early in the morning.
+- **Age differences.** Older participants used their phones less often, and stayed
+  longer in an app once they opened it.
+- **Context and purpose.** About two thirds of surveyed use happened at home. The
+  most common uses were finding information, entertainment and contacting people.
+
+## What it means
+
+A single daily total hides very different kinds of use. Researchers studying
+effects on attention or well-being should consider when, where and how often
+people use their phones, and time surveys to match these rhythms.
+
+## Limitations
+
+The sample was quota-targeted and weighted, not random, and covers adults in one
+country. Logs record what the device did, not whether someone was looking at it.
+iPhone data were self-transcribed daily averages and less detailed than Android
+logs.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.51685/jqd.2025.019)
+
+## Abstract
+
+Understanding typical smartphone behavior increasingly relies on device-enabled
+fine-grained data sources that go beyond retrospective self-reports. This study
+contributes to this knowledge by studying how, when, and under what conditions
+people engage with their smartphones, using a rich mixed-method dataset that
+combines Android logging, iOS data donation, and mobile experience sampling. The
+dataset captures both the quantity and quality of smartphone use among a large,
+quota-targeted sample of German adults (n = 1,797). The descriptive findings
+indicate that smartphone engagement is characterized by frequent interactions.
+Most sessions last under seven minutes, and app use rarely exceeds two minutes.
+Usage rhythms vary throughout the day: shorter glances dominate during constrained
+periods, while longer sessions cluster around mornings and evenings. Younger users
+display more fragmented usage patterns, whereas older adults tend to engage in
+fewer but longer sessions. These patterns reflect the situational affordances and
+gratifications of different types of mobile interactions and highlight the
+temporal structure of smartphone use. By mapping these rhythms and use types, our
+findings offer a foundation for theorizing about the cognitive, behavioral, and
+emotional consequences of smartphone use and provide practical guidance for
+researchers employing intensive longitudinal and real-time measurement approaches.
+
+## Citation
+
+Toth, R., Parry, D., & Emmer, M. (2025). From screen time to daily rhythms: A mixed methods study of smartphone use among German adults. *Journal of Quantitative Description: Digital Media, 5*, 1–63. <https://doi.org/10.51685/jqd.2025.019>

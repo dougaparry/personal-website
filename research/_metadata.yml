@@ -1,0 +1,4 @@
+# Each page writes its own citation, so Quarto's "For attribution" block is off.
+format:
+  html:
+    appendix-cite-as: false

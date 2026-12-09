@@ -98,8 +98,18 @@ fmt_venue <- function(r) {
   }
 }
 
+## Plain-language pages in research/ are matched to entries by DOI.
+bare_doi <- function(x) tolower(sub("^.*?(10\\.[0-9]{4,}/)", "\\1", trimws(x), perl = TRUE))
+summaries <- unlist(lapply(list.files("research", "\\.qmd$", full.names = TRUE), function(f) {
+  d <- grep("^  doi:", readLines(f, warn = FALSE, encoding = "UTF-8"), value = TRUE)
+  if (length(d)) setNames(sub("qmd$", "html", f), bare_doi(sub("^  doi:", "", d[1])))
+}))
+
 fmt_links <- function(r) {
   L <- character(0)
+  page <- if (!is.null(r$doi)) unname(summaries[bare_doi(r$doi)]) else NA
+  if (length(page) && !is.na(page))
+    L <- c(L, sprintf('<a href="%s">Summary</a>', page))
   pdf <- file.path("files/papers", paste0(r$key, ".pdf"))
   if (file.exists(pdf))
     L <- c(L, sprintf('<a href="%s" target="_blank">PDF</a>', pdf))

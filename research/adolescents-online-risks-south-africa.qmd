@@ -1,0 +1,74 @@
+---
+title: "How do adolescents in a low-income community handle risks on social media?"
+description-meta: "Interviews with 20 adolescents in a semi-rural South African village show how online and offline risks overlap, and how digital literacy develops informally."
+author: ["Mienke M. Steytler", "Douglas A. Parry"]
+date: 2026-05-30
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "The promise and peril of social media: How context shapes online risks and digital literacy among adolescents in a semi-rural South African community"
+  container-title: "Journal of Children and Media"
+  doi: 10.1080/17482798.2026.2681084
+  url: https://doi.org/10.1080/17482798.2026.2681084
+google-scholar: true
+---
+
+A qualitative study in the *Journal of Children and Media*.
+
+## Overview
+
+Much of what we know about young people and social media comes from high-income
+settings. We interviewed 20 adolescents, aged 13 to 18, in a village in South
+Africa's Western Cape about what they use social media for, the risks they meet
+and how they learn to deal with them.
+
+## Key findings
+
+- **Social media offered escape and connection.** It provided entertainment,
+  belonging and a view of other possible futures. Owning a smartphone, rather
+  than sharing one, widened what adolescents could do.
+- **Online and offline risks ran together.** Local violence, gendered power
+  relations and inequality carried into social media, which also added risks such
+  as unwanted sexual content and contact from strangers.
+- **Knowing the risk did not always prevent it.** Many knew that contact with
+  strangers could be dangerous but still engaged, often out of a wish for
+  connection.
+- **Digital literacy was a patchwork.** Skills such as blocking or avoiding
+  content were picked up from peers, relatives and experience. They were mostly
+  reactive, and only two participants had ever reported harmful content.
+
+## What it means
+
+Programmes in settings like this should not assume that schools or parents can
+provide structured guidance. Strengthening the peer and adult networks that
+adolescents already rely on may be more realistic.
+
+## Limitations
+
+The study describes experiences in one community and is not meant to be
+representative. The interviewer lived in the village, which helped build trust
+but may also have shaped what participants chose to share.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1080/17482798.2026.2681084)
+- [Interview schedule and supplementary materials](https://osf.io/ar38g)
+
+## Abstract
+
+Debates about online risks often overlook the realities of young people
+navigating structural adversity and inequality. This qualitative study explores
+how adolescents in a low-income, semi-rural South African community navigate the
+double-edged nature of social media. Drawing on in-depth interviews, we show how
+offline violence, gendered power dynamics, and structural inequalities are
+entangled with online experiences, creating overlapping risks that amplify
+existing vulnerabilities. Simultaneously, social media is a source of
+entertainment, belonging, and glimpses of alternative futures, particularly for
+adolescents with personal smartphone access. Digital literacy in this context is
+informal and reactive, shaped by peers and trusted adults rather than formal
+education. These findings show how local contexts shape both the benefits and
+harms of social media as well as the forms of digital literacy that develop.
+
+## Citation
+
+Steytler, M. M., & Parry, D. A. (2026). The promise and peril of social media: How context shapes online risks and digital literacy among adolescents in a semi-rural South African community. *Journal of Children and Media*. Advance online publication. <https://doi.org/10.1080/17482798.2026.2681084>

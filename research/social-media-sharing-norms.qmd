@@ -1,0 +1,89 @@
+---
+title: "Does seeing others share make us share more on social media?"
+description-meta: "Two preregistered experiments show that when most posts in a feed show faces, people see sharing their own face as normal and are more willing to do it."
+author: ["Philipp K. Masur", "Douglas A. Parry"]
+date: 2026-06-25
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "When Sharing Becomes the Norm: How Disclosure Prevalence and Relational Similarity Shape Social Norms on Social Media"
+  container-title: "Technology, Mind, and Behavior"
+  volume: 7
+  issue: 3
+  page: "166-181"
+  doi: 10.1037/tmb0000200
+  url: https://doi.org/10.1037/tmb0000200
+google-scholar: true
+---
+
+Two preregistered experiments in *Technology, Mind, and Behavior*.
+
+## Overview
+
+We built a mock photo-sharing network, Travelgram, and changed how many posts
+showed people's faces or revealed personal information. We then asked what
+participants thought was normal there, and what they would share themselves. The
+studies included 589 and 1,337 adults in the United Kingdom.
+
+## Key findings
+
+- **What others show shapes what seems normal.** More posts with faces led people
+  to think that showing yourself was both common and appropriate.
+- **It also shaped intentions.** In the second study, a feed with 90% faces,
+  compared with 5%, raised willingness to show oneself by about half a point on a
+  seven-point scale. A feed with 25% faces made no significant difference.
+- **Text mattered less.** Revealing captions affected what seemed common, but did
+  not increase intentions to share personal information.
+- **Likes and comments made no detectable difference.**
+- **Similarity worked in two ways.** People who saw other users as similar relied
+  less on the feed to judge the norm, but acted more on the norm they perceived.
+
+## What it means
+
+How common a behaviour looks in a feed can matter more than how much approval it
+receives. This is relevant for privacy, and for how trends in personal sharing
+spread.
+
+## Limitations
+
+Participants used the platform only briefly and were online panel members who were
+mostly highly educated. The main outcome was intention to share; very few people
+actually posted a picture of themselves. Similarity was measured rather than
+manipulated, so conclusions about its role are not causal.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1037/tmb0000200)
+- [Preprint](https://osf.io/preprints/psyarxiv/37fwg_v1)
+- [Data, materials and analysis scripts](https://osf.io/zw6pb/)
+
+## Abstract
+
+Social media constitute norm-rich environments in which user behavior is shaped by
+continuous exposure to others’ actions and reactions. Self-disclosure seems
+especially responsive to such cues, making it important to understand how online
+contexts encourage or discourage sharing. While prior research shows that
+descriptive norms (perceptions of what others are actually doing) and injunctive
+norms (perceptions of what others approve or disapprove of) guide disclosure, the
+relative impact of behavioral prevalence, reinforcement signals such as likes and
+comments, and relational similarity has not been clearly established. This article
+addresses this gap by examining how distinct normative cues shape both visual
+(showing one’s face) and written disclosure (revealing personal information in
+captions) online. In two preregistered experiments (n1 = 589, n2 = 1,337), we let
+participants use a simulated but ecologically valid social media platform,
+allowing us to independently manipulate disclosure prevalence as well as
+reinforcement via likes and comments. Results show that prevalence of visual
+disclosure consistently increased descriptive and injunctive norms, which in turn
+positively influenced disclosure intentions. Written disclosure also increased
+norm perceptions but not disclosure intentions, suggesting modality-specific
+differences. Similarity decreased reliance on prevalence for norm inference but
+strengthened the motivational pull of norms once formed. Surprisingly,
+reinforcement cues had no effect on these dynamics. These findings refine social
+norm theory by distinguishing norm inference from adoption and highlight
+prevalence as a stable normative driver of visual disclosure. Practically, they
+raise concerns about vulnerability to peer behaviors on social media and the
+spread of risky online trends.
+
+## Citation
+
+Masur, P. K., & Parry, D. A. (2026). When sharing becomes the norm: How disclosure prevalence and relational similarity shape social norms on social media. *Technology, Mind, and Behavior, 7*(3), 166–181. <https://doi.org/10.1037/tmb0000200>
