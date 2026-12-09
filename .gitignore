@@ -20,3 +20,6 @@ quarto.tar.gz
 .vscode/
 
 **/*.quarto_ipynb
+
+# Local Claude Code settings
+.claude/

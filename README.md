@@ -1,79 +1,49 @@
-# dougaparry.com
+# Douglas A. Parry
 
-Personal academic website, built with [Quarto](https://quarto.org) and deployed
-to Netlify from GitHub.
+Source for my academic website, **[dougaparry.com](https://dougaparry.com)**.
 
-## Structure
+I am an Assistant Professor of Media Psychology at the Vrije Universiteit
+Amsterdam. I study how adolescents and young adults engage with digital media,
+what this means for cognition and well-being, and how to measure that use well.
 
-```
-_quarto.yml          Site config: navbar, theme, fonts
-styles.scss          The look & feel (clean minimal, teal accent)
-index.qmd            Landing page (about, photo, links)
-publications.qmd     Publications list
-blog.qmd             Blog listing page
-posts/               One folder per blog post
-  _metadata.yml      Settings applied to all posts (incl. freeze)
-  welcome/index.qmd  Example post with runnable R
-images/              profile.jpg, favicon.png  (replace the placeholders)
-files/               cv.pdf and files/papers/*.pdf
-_freeze/             Cached R output (auto-created; commit it)
-netlify.toml         Build config for Netlify
-```
+## On the site
 
-## First-time setup
+- [About](https://dougaparry.com): research interests and affiliations
+- [Publications](https://dougaparry.com/publications.html): articles, chapters and conference papers
+- [Brief Experience Sampling Primer](https://dougaparry.com/esm-primer/): an introduction to ESM, EMA and related intensive longitudinal methods
 
-1. Install Quarto: <https://quarto.org/docs/get-started/>
-   (on macOS: `brew install --cask quarto`)
-2. For the R blog posts, install R and the `rmarkdown` package:
-   `install.packages("rmarkdown")`
+## How it is built
 
-## Everyday workflow
+The site is written in [Quarto](https://quarto.org). Every push to `main` runs a
+GitHub Actions workflow that renders the site and deploys it to Netlify.
 
-```bash
-quarto preview      # live preview at localhost while you edit
-quarto render       # build the whole site into _site/
-```
+| Path | Contents |
+|---|---|
+| `index.qmd` | Home page |
+| `publications.qmd`, `publications.bib` | Publication list, generated from BibTeX with base R |
+| `esm-primer/` | Pre-built Quarto book, copied across without re-rendering |
+| `_quarto.yml`, `styles.scss` | Navigation, metadata and styling |
+| `scripts/post-render.R` | Canonical links, sitemap entries and analytics for the Primer |
+| `files/` | CV and paper PDFs |
+| `blog.qmd`, `posts/` | Blog, currently switched off |
 
-Then commit and push. **Commit the `_freeze/` folder** — it holds the cached R
-results so Netlify can build without needing R installed.
+## Working on it
+
+Building locally needs [Quarto](https://quarto.org/docs/get-started/), R and the
+`rmarkdown` package.
 
 ```bash
-git add -A
-git commit -m "Update site"
-git push
+quarto preview
 ```
 
-Netlify rebuilds automatically on push.
+**Publications.** Export the "My Publications" collection from Zotero as BibTeX,
+replace `publications.bib` (leaving out the `file` and `abstract` fields), and
+push. A PDF saved as `files/papers/<citation key>.pdf` is linked automatically.
 
-## Replace the placeholders
+**Blog.** To switch it back on, follow the comment under `render:` in
+`_quarto.yml` and add the Blog link to the navbar.
 
-- `images/profile.jpg` — your photo (square works best)
-- `images/favicon.png` — small site icon
-- `files/cv.pdf` — your real CV
-- Social links and email in `_quarto.yml` and `index.qmd`
-- Publications in `publications.qmd` (a template block is included)
+## Analytics
 
-## Add a blog post
-
-```bash
-mkdir posts/my-new-post
-```
-
-Create `posts/my-new-post/index.qmd` with front matter:
-
-```yaml
----
-title: "My post title"
-description: "One-line summary shown on the blog list."
-date: "2026-07-15"
-categories: [R, methods]
----
-```
-
-Write prose and R chunks. Run `quarto render`, commit (with `_freeze/`), push.
-
-## Deployment
-
-Connect this GitHub repo to Netlify once. `netlify.toml` tells Netlify to
-download the Quarto CLI and run `quarto render`; because R output is frozen,
-no R is needed on the build server.
+Page views are counted with [GoatCounter](https://www.goatcounter.com), which
+does not use cookies.
