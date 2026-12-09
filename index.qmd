@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "Douglas A. Parry"
+description-meta: "Assistant Professor of Media Psychology at the Vrije Universiteit Amsterdam, studying young people's digital media use, cognition and well-being."
 page-layout: full
 toc: false
 ---
@@ -73,3 +74,40 @@ You can browse my [publications](publications.qmd) or grab my
 
 Have a question or want to collaborate? I'd love to hear from you.
 [Send me an email](mailto:d.a.parry@vu.nl).
+
+<!-- Structured data: tells search engines who this page is about. -->
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://dougaparry.com/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Douglas A. Parry",
+    "alternateName": ["Douglas Parry", "Doug Parry"],
+    "honorificPrefix": "Dr.",
+    "url": "https://dougaparry.com/",
+    "image": "https://dougaparry.com/images/dougaparry.png",
+    "jobTitle": "Assistant Professor of Media Psychology",
+    "affiliation": [
+      { "@type": "CollegeOrUniversity", "name": "Vrije Universiteit Amsterdam" },
+      { "@type": "CollegeOrUniversity", "name": "Stellenbosch University" },
+      { "@type": "ResearchOrganization", "name": "Weizenbaum Institute for the Networked Society" }
+    ],
+    "knowsAbout": ["digital media use", "media psychology", "attention and cognitive control", "digital well-being", "digital literacy", "experience sampling", "digital trace data", "meta-analysis"],
+    "identifier": "https://orcid.org/0000-0002-6443-3425",
+    "sameAs": [
+      "https://orcid.org/0000-0002-6443-3425",
+      "https://scholar.google.co.za/citations?user=EhrDFkYAAAAJ",
+      "https://osf.io/sa5x4",
+      "https://www.researchgate.net/profile/Douglas_Parry",
+      "https://github.com/dougaparry",
+      "https://www.linkedin.com/in/dougaparry/",
+      "https://bsky.app/profile/dougaparry.bsky.social"
+    ]
+  }
+}
+</script>
+```

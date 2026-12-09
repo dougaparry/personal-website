@@ -1,9 +1,13 @@
 project:
   type: website
   output-dir: _site
+  # The blog is switched off until there are real posts. To bring it back,
+  # delete the two "!" lines and add "posts/**/*.qmd" below.
   render:
     - "*.qmd"
-    - "posts/**/*.qmd"
+    - "!blog.qmd"
+    - "!posts/"
+  post-render: scripts/post-render.R
   resources:
     - "_headers"        # Netlify security headers, copied into _site/
     - "esm-primer/**"   # pre-built Quarto book, passed through un-rendered
@@ -13,6 +17,9 @@ website:
   description: "Media psychologist studying digital media, cognition, and well-being."
   site-url: "https://dougaparry.com"
   favicon: images/favicon.png
+  image: images/social.jpg      # preview image when a page is shared
+  open-graph: true
+  twitter-card: true
   search: false
   navbar:
     logo: ""

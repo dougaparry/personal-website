@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-pagetitle: "Publications, Douglas A. Parry"
+description-meta: "Journal articles, book chapters and conference papers by Douglas A. Parry on digital media use, attention, measurement and well-being."
 toc: true
 toc-title: "Jump to year"
 ---
