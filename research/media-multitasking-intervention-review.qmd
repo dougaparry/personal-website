@@ -1,0 +1,73 @@
+---
+title: "Can anything undo the effects of media multitasking?"
+description-meta: "A systematic review of 15 intervention studies built on awareness, restriction or mindfulness found mixed results, especially on performance tests."
+author: ["Douglas A. Parry", "Daniel B. Le Roux"]
+date: 2019-03-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Media multitasking and cognitive control: A systematic review of interventions"
+  container-title: "Computers in Human Behavior"
+  volume: 92
+  page: "316-327"
+  doi: 10.1016/j.chb.2018.11.031
+  url: https://doi.org/10.1016/j.chb.2018.11.031
+google-scholar: true
+---
+
+A systematic review in *Computers in Human Behavior*.
+
+## Overview
+
+Heavy media multitasking has been linked to differences in how people control
+their attention, and researchers have asked what might be done about it. We
+reviewed studies that tried to change multitasking or related behaviour and then
+measured attention or performance. Fifteen studies met our criteria.
+
+## Key findings
+
+- **Three kinds of intervention.** Studies raised awareness of media use,
+  restricted it or used mindfulness practice.
+- **No approach worked consistently.** Each had some positive and some null
+  results.
+- **Self-reports and tests disagreed.** People often felt more focused, while
+  results on performance tasks were mixed and sometimes worse, for example after
+  being separated from a phone in a single lab session.
+- **Most were very short.** Eight of the studies took place in a single session.
+
+## What it means
+
+These interventions may change how people choose to direct their attention more
+than their underlying capacity to do so. Awareness of one's own behaviour
+appears to be a shared ingredient. Longer and better controlled studies are
+needed.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1016/j.chb.2018.11.031)
+
+## Abstract
+
+Extending from the increasing prevalence of media in personal, social, and work
+environments, research has indicated that media multitasking (i.e., engaging in
+more than one media or non-media activity simultaneously) is associated with
+changes in cognitive control and failures of everyday executive functioning.
+While more research is required to elucidate these associations, the emergent
+trend, while small, suggests a negative relationship between high levels of media
+multitasking and aspects of cognitive control. In response, researchers have
+called for studies investigating the remedial efficacy of interventions
+targeting the effects of media multitasking on executive functioning. To provide
+a foundation for such research this systematic review integrates current
+findings concerning such interventions. Four databases (Web of Science, Scopus,
+Academic Search Premier, and PsycINFO) were searched to identify relevant
+studies, producing 2792 results. 15 studies met the eligibility criteria. At the
+time of review current interventions fall into three categories: awareness,
+restriction, and mindfulness. While some interventions have been effective at
+changing behaviour or cognitive outcomes, no single category contains
+interventions which, categorically, produced improvements in attention-related
+performance. Extending from this synthesis key research gaps are identified,
+with suggestions for future research proposed.
+
+## Citation
+
+Parry, D. A., & Le Roux, D. B. (2019). Media multitasking and cognitive control: A systematic review of interventions. *Computers in Human Behavior, 92*, 316–327. <https://doi.org/10.1016/j.chb.2018.11.031>

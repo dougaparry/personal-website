@@ -1,0 +1,69 @@
+---
+title: "What drives off-task media use in lectures?"
+description-meta: "Focus groups with 30 students point to norms, fear of missing out, persistence, control over devices, lecture quality and other people's screens."
+author: ["Douglas A. Parry", "Daniel B. Le Roux"]
+date: 2019-01-01
+date-format: "YYYY"
+citation:
+  type: chapter
+  title: "Off-task media use in lectures: Towards a theory of determinants"
+  container-title: "ICT education"
+  editor: ["Salah Kabanda", "Hussein Suleman", "Stefan Gruner"]
+  publisher: "Springer"
+  page: "49-64"
+  doi: 10.1007/978-3-030-05813-5_4
+  url: https://doi.org/10.1007/978-3-030-05813-5_4
+google-scholar: true
+---
+
+A qualitative study in *ICT Education*, from the 2018 conference of the Southern
+African Computer Lecturers' Association.
+
+## Overview
+
+Many students use their devices for unrelated things during lectures. Less was
+known about why. We held five focus groups with 30 undergraduates at a South
+African university and used what they said to propose a model of what drives this
+behaviour.
+
+## Key findings
+
+- **It is seen as normal.** With few explicit rules, seeing others do it made it
+  feel acceptable.
+- **Personal differences matter.** Fear of missing out pulls students towards
+  their devices, persistence with long-term goals helps them resist and some
+  take steps such as putting phones out of sight.
+- **So does the lecture.** Boredom prompts it, and an engaging lecturer reduces
+  it.
+- **Screens spread distraction.** Seeing what neighbours are doing can set it off.
+
+The model also includes lecturers' device policies, although few students had
+experience of one.
+
+## What it means
+
+Banning devices is not the only option. Lecturers can explain what switching
+costs, help students control notifications and consider a device-free part of
+the room.
+
+## Read the paper
+
+- [Published chapter](https://doi.org/10.1007/978-3-030-05813-5_4)
+
+## Abstract
+
+A growing body of evidence indicates that university students frequently engage
+in off-task media use (OTMU) during lectures. While the bulk of research in this
+area has considered the frequency and impact of such behaviour, little work
+concerning the subjective and contextual factors that determine OTMU in academic
+settings has been conducted. In this study we adopt a qualitative approach to
+consider the determinants of this behaviour. Seven key factors that determine
+students’ OTMU in lectures are identified: OTMU policy, OTMU norms, Fear of
+missing out, Grit, Control over technology, Quality of lecture, and Visibility
+of peers’ OTMU. We propose a model which specifies the relationships between
+these factors and discuss how institutions and lecturers can navigate the
+challenges posed by OTMU in lectures.
+
+## Citation
+
+Parry, D. A., & Le Roux, D. B. (2019). Off-task media use in lectures: Towards a theory of determinants. In S. Kabanda, H. Suleman, & S. Gruner (Eds.), *ICT education* (pp. 49–64). Springer. <https://doi.org/10.1007/978-3-030-05813-5_4>

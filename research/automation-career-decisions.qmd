@@ -1,0 +1,64 @@
+---
+title: "Do students think about automation when choosing a career?"
+description-meta: "Most of 935 South African students felt informed about automation and expected it to replace some work, but few saw their own future jobs at risk."
+author: ["Sakhumzi N. Mbilini", "Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2019-09-17
+date-format: "MMMM YYYY"
+citation:
+  type: paper-conference
+  title: "Does automation influence career decisions among South African students?"
+  container-title: "Proceedings of the South African Institute of Computer Scientists and Information Technologists 2019"
+  publisher: "ACM"
+  page: "1-10"
+  doi: 10.1145/3351108.3351137
+  url: https://doi.org/10.1145/3351108.3351137
+google-scholar: true
+---
+
+A conference paper from SAICSIT 2019.
+
+## Overview
+
+Automation is expected to change which work people are needed for. We asked 935
+undergraduates at a South African university what they know and believe about
+it, and whether it affects the careers they choose.
+
+## Key findings
+
+- **Students felt well informed,** although we measured how informed they felt
+  and not what they knew.
+- **Replacement was expected, elsewhere.** Most agreed that machines will replace
+  human workers, but few thought the work they planned to do would be automated.
+- **Machine intelligence divided them.** About four in ten agreed that machines
+  will soon be as intelligent as humans.
+- **It rarely shaped choices.** Most said automation did not influence their
+  career decisions. About 22% said it did.
+
+## What it means
+
+Many students seem to believe their chosen careers are safe, perhaps without a
+clear picture of what can be automated. Careers advisers, parents and
+universities may have a part in explaining what these changes could mean.
+
+## Read the paper
+
+- [Published paper](https://doi.org/10.1145/3351108.3351137)
+
+## Abstract
+
+The potential impact of rapidly advancing automation technologies on the demand
+for human labour has emerged as a prominent discourse in mainstream and academic
+media. In this study we advance this line of inquiry by determining the extent
+to which automation influences the career decisions of university students. 935
+undergraduate students at a large, research-oriented university completed a
+survey which addresses level of awareness of automation, beliefs about
+automation, as well as the factors and sources of influence which impact career
+decisions. Our findings suggest that, while most students perceive themselves to
+be well informed about automation, and generally believe that machines will
+displace human labour, they do not consider their own future occupations to be
+susceptible to automation. Accordingly, few students consider automation as a
+factor when making career decisions.
+
+## Citation
+
+Mbilini, S. N., Le Roux, D. B., & Parry, D. A. (2019). Does automation influence career decisions among South African students? In *Proceedings of the South African Institute of Computer Scientists and Information Technologists 2019* (pp. 1–10). ACM. <https://doi.org/10.1145/3351108.3351137>

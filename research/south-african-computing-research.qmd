@@ -1,0 +1,76 @@
+---
+title: "What does South African computing research look like?"
+description-meta: "An analysis of 11,180 publications from 2008 to 2017 on how much South African computing researchers publish, where, on what and with whom."
+author: ["Douglas A. Parry"]
+date: 2019-07-24
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Computing research in South Africa: A scientometric investigation"
+  container-title: "South African Computer Journal"
+  volume: 31
+  issue: 1
+  page: "51-79"
+  doi: 10.18489/sacj.v31i1.674
+  url: https://doi.org/10.18489/sacj.v31i1.674
+google-scholar: true
+---
+
+A scientometric study in the *South African Computer Journal*.
+
+## Overview
+
+Earlier reviews had looked at single parts of South African computing research.
+I set out to describe the whole field, using 11,180 publications indexed in
+Scopus from 2008 to 2017.
+
+## Key findings
+
+- **Fast growth.** Annual output more than tripled, growing faster than South
+  African research overall.
+- **Conference papers dominate.** They made up 61% of outputs, although they drew
+  a smaller share of citations than journal articles.
+- **A few universities produce much of it.** Pretoria, Cape Town, Johannesburg
+  and KwaZulu-Natal together accounted for about half.
+- **Applied topics are prominent,** including ICT for development, education and
+  information security.
+- **Collaboration is common but fragmented.** Most work has more than one author,
+  yet many groups have few links to one another, and few international links are
+  with other African countries.
+
+## What it means
+
+The field is growing, but that growth needs support. I recommend stronger
+partnerships between institutions, research groups that involve students, more
+attention to quality and turning conference papers into journal articles.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.18489/sacj.v31i1.674)
+
+## Abstract
+
+Limited attention has been afforded to mapping the ‘landscape’ of South African
+computing research. Prior studies have considered singular sub-disciplines,
+publications, or publication types. Given the growing prominence of computing
+disciplines, it is necessary to identify the patterns of research production,
+publication, collaboration, and impact of South African computing research. This
+study presents a scientometric investigation in this regard. Through the
+analysis of data accessed from the Scopus citation enhanced bibliographic
+database, the investigation presents findings in relation to annual research
+production, institutional differences in outputs, topics, collaboration, and
+citation impact. While characterised by institutional differences, over the
+period considered, South African computing research output has increased at a
+greater rate than that of South African research at large. Additionally, despite
+accounting for a greater proportion of all outputs, conference papers account
+for a smaller proportion of citations relative to journal articles or book
+chapters. Corresponding to previous investigations, there exists a tendency
+towards applied computing topics in contrast to more theoretical topics.
+Finally, the collaboration network was shown to be particularly de-centralised
+with many researchers clustered around institutions. The findings are of
+interest to all researchers conducting computing or related research in South
+Africa.
+
+## Citation
+
+Parry, D. A. (2019). Computing research in South Africa: A scientometric investigation. *South African Computer Journal, 31*(1), 51–79. <https://doi.org/10.18489/sacj.v31i1.674>

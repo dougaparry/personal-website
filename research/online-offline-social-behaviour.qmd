@@ -1,0 +1,69 @@
+---
+title: "Does socialising online come at the cost of socialising offline?"
+description-meta: "A survey of students' Facebook and Instagram use found no sign that being more active online went with seeing people less in person."
+author: ["Amy Broughton", "Mila Daly", "Nickel-Jon Marx", "Michael Nieuwoudt", "Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2019-09-17
+date-format: "MMMM YYYY"
+citation:
+  type: paper-conference
+  title: "An exploratory investigation of online and offline social behaviour among digital natives"
+  container-title: "Proceedings of the South African Institute of Computer Scientists and Information Technologists 2019"
+  publisher: "ACM"
+  page: "1-10"
+  doi: 10.1145/3351108.3351146
+  url: https://doi.org/10.1145/3351108.3351146
+google-scholar: true
+---
+
+A conference paper from SAICSIT 2019.
+
+## Overview
+
+We described what students do on Facebook and Instagram in three ways:
+producing content, consuming it and reacting to it. We then asked how this
+relates to socialising in person and to personality. We surveyed 260 students at
+a South African university.
+
+## Key findings
+
+- **Instagram was used more** than Facebook.
+- **Posting was rare.** Looking and reacting were far more common than creating
+  content.
+- **No negative links.** Where online activity related to offline socialising,
+  mostly in larger groups and for Instagram, more of one went with more of the
+  other. The links were small.
+- **Personality explained more.** Extraversion in particular was a much stronger
+  predictor of socialising in larger groups than Instagram activity was.
+
+## What it means
+
+These results do not support the idea that online social activity replaces time
+with people. The three types of behaviour may be a useful way to look beyond time
+spent on a platform.
+
+## Read the paper
+
+- [Published paper](https://doi.org/10.1145/3351108.3351146)
+
+## Abstract
+
+In response to calls for IS researchers to investigate how digital natives are
+using information and communication technologies to shape their interpersonal
+interactions, an exploratory, survey-based study was conducted to investigate
+patterns of online social behaviour on two popular SNSs (Facebook and Instagram)
+and, on this basis, compare their online and offline social behaviour. To
+capture online social behaviour a novel typology involving three high-level
+interactions — producing, consuming, and reacting — was proposed. The
+investigation found that, among digital natives, Instagram is used more
+frequently than Facebook, with consumptive behaviour on Instagram occurring most
+frequently, and productive behaviour on Facebook occurring least frequently.
+While online social behaviour was found to positively relate to offline
+socialisation, personality traits were found to account for a larger proportion
+of the variance in offline social behaviour than online actions. The findings
+are of particular relevance to those seeking to understand associations between
+behaviour online and behaviour offline. Moreover, the typology introduced is
+likely to be useful in a variety of contexts.
+
+## Citation
+
+Broughton, A., Daly, M., Marx, N.-J., Nieuwoudt, M., Le Roux, D. B., & Parry, D. A. (2019). An exploratory investigation of online and offline social behaviour among digital natives. In *Proceedings of the South African Institute of Computer Scientists and Information Technologists 2019* (pp. 1–10). ACM. <https://doi.org/10.1145/3351108.3351146>

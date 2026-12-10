@@ -1,0 +1,84 @@
+---
+title: "Do heavy media multitaskers pay attention differently?"
+description-meta: "In a browser game played by 1,063 students, light multitaskers were more affected by what a distracting banner showed than heavy multitaskers were."
+author: ["Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2019-07-12
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Investigating differences in the attention distribution strategies of high and low media multitaskers through a two-dimensional game"
+  container-title: "Cyberpsychology: Journal of Psychosocial Research on Cyberspace"
+  volume: 13
+  issue: 3
+  page: "2"
+  doi: 10.5817/CP2019-3-2
+  url: https://doi.org/10.5817/CP2019-3-2
+google-scholar: true
+---
+
+An exploratory study in *Cyberpsychology: Journal of Psychosocial Research on
+Cyberspace*.
+
+## Overview
+
+Laboratory tests of attention usually use meaningless distractions. We wanted to
+see what happens with distractions that mean something, in an ordinary setting.
+As part of an online survey, 1,063 students played a simple game of keeping a
+ball in the air while a banner sat beside it, showing either a bank advert or a
+post from a popular student Facebook page.
+
+## Key findings
+
+- **No overall difference.** Heavy and light media multitaskers did about equally
+  well at the game when the banner was ignored in the comparison.
+- **Content mattered to light multitaskers.** They did better with the bank
+  advert than with the Facebook post. Heavy multitaskers did much the same with
+  either.
+- **Light multitaskers remembered a little more** of what the banners said.
+- **Differences faded.** By the third round of the game they were gone.
+
+## What it means
+
+Light multitaskers seemed more selective about which distractions deserved
+attention, while heavy multitaskers attended regardless. Differences between the
+groups may reflect strategy, and tests with meaningless distractors could miss
+them.
+
+## Limitations
+
+The game was new and has not been validated, and the effects were small. The
+banners may not distract other groups in the same way. The design cannot show
+whether multitasking causes these differences.
+
+## Read the paper
+
+- [Published article (free to read)](https://doi.org/10.5817/CP2019-3-2)
+- [Source code for the game](https://osf.io/auhvx/?view_only=a5d89e8f99474655bf98ce29b691a569)
+
+## Abstract
+
+The rapid advancement of mobile computing devices and the ever-growing range of
+infotainment services they enable have cultivated high levels of media
+multitasking. Studies have considered the effects of this form of behaviour for
+cognitive control ability, with findings suggesting that chronic media
+multitasking is associated with reduced inhibitory control. In this study we
+advance knowledge in this domain by investigating differences in the attention
+distribution strategies of high and low media multitaskers (HMMs and LMMs)
+through a simple, two-dimensional game. 1 063 university students completed a
+web-based survey concerning their media multitasking behaviour and played the 2D
+game. Contributing to the ecological validity of the study the game was played
+within the respondent’s web-browser, as part of the survey, at a time and place
+(and on a computer) of their choosing. During gameplay one of two different
+banners, both irrelevant to the game, were displayed adjacent to the game. No
+instructions were provided in relation to the banners. Our analysis considered
+respondents’ performance in the game in relation to both their media
+multitasking and the content of the banner displayed. Our findings suggest that
+while HMMs attend to distracting stimuli independent of their content or
+salience, LMMs are more selective. This selectivity enables improved primary
+task performance when distracting stimuli are deemed unimportant. Additionally,
+we found that LMMs generally recalled banner information more accurately after
+the game was played.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2019). Investigating differences in the attention distribution strategies of high and low media multitaskers through a two-dimensional game. *Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 13*(3), Article 2. <https://doi.org/10.5817/CP2019-3-2>
