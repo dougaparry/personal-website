@@ -46,12 +46,6 @@ from these data inform debates about politics, mental health and misinformation.
 Regulation that compels data access may help, but would not remove every
 problem.
 
-## Limitations
-
-The Comment rests on our experience and uses a handful of platforms as examples.
-The terms discussed were those in place in August 2023 and may have changed.
-Nothing in it is legal advice.
-
 ## Read the paper
 
 - [Published article](https://doi.org/10.1038/s41562-023-01750-2)

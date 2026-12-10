@@ -1,0 +1,91 @@
+---
+title: "Does attention to the wrong online world add to stress at work?"
+description-meta: "A survey of 299 knowledge workers on thinking about work messages during personal time, and personal ones during work, and how this relates to stress."
+author: ["Liezel Conradie", "Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2023-08-30
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Cross-domain online vigilance, boundary management and stress among knowledge workers"
+  container-title: "South African Journal of Business Management"
+  volume: 54
+  issue: 1
+  doi: 10.4102/sajbm.v54i1.3896
+  url: https://doi.org/10.4102/sajbm.v54i1.3896
+google-scholar: true
+---
+
+A preregistered survey in the *South African Journal of Business Management*.
+
+## Overview
+
+Online vigilance is the habit of thinking about, monitoring and responding to
+what is happening online. We looked at it when it crosses a boundary: attention
+to work messages during personal time, or to personal ones during work. We
+surveyed 299 knowledge workers, mostly in South Africa, in April 2021.
+
+## Key findings
+
+- **No clear link with stress.** Neither kind of cross-boundary vigilance
+  predicted how stressed people felt.
+- **Boundary preferences did not change this.** People who prefer to keep work
+  and personal life apart were not more affected.
+- **Work intrudes more than personal life.** People reported more vigilance
+  about work in their own time than about personal matters at work.
+- **Younger workers found personal channels harder to leave.** Those under 35
+  reported more personal vigilance while working. This was an exploratory
+  analysis.
+
+## What it means
+
+Clear norms about availability may help people to switch off. The findings do
+not show that this kind of attention is a major source of stress, but the study
+has limits that mean the question remains open.
+
+## Limitations
+
+The survey was at one point in time, relied on self-report and used a sample
+recruited through LinkedIn during pandemic restrictions. Stress scores varied
+very little, which makes relationships hard to detect. The vigilance scales were
+adapted for this study and need further testing.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.4102/sajbm.v54i1.3896)
+
+## Abstract
+
+**Purpose:** High levels of online media use and permanent connectedness are
+common features of contemporary life in the developed world. In recent studies,
+the concept of online vigilance has been adopted to describe individuals’ chronic
+attentional orientation towards and engagement with their online spheres. The
+present study extends this notion by investigating its role in relation to stress
+and boundary management.
+
+**Design/methodology/approach:** A sample of 299 knowledge workers completed an
+online survey concerning the role of cross-domain online vigilance in the
+blurring of work-personal boundaries and the potential impact this may have on
+perceived stress.
+
+**Findings/results:** Contrary to extant evidence, the findings of this study
+indicate that cross-domain online vigilance does not predict stress, neither on
+its own nor when interacting with individuals’ domain segmentation preferences.
+However, the findings indicate that younger knowledge workers, more than their
+older colleagues, have trouble disconnecting from their personal online spheres
+while working.
+
+**Practical implications:** Work communication policies and norms should enable
+workers to psychologically disconnect from work during non-working hours and
+should be sensitive to the differences in personal preferences for boundary
+segmentation. Constant psychological connection to personal online communication
+may impact performance among younger knowledge workers.
+
+**Originality/value:** The present study is the first to consider the notion of
+online vigilance in relation to boundary management and stress among knowledge
+workers. The findings are particularly relevant given the increased blurring of
+work-personal boundaries that results from organisations adopting
+work-from-anywhere policies following the COVID-19 pandemic.
+
+## Citation
+
+Conradie, L., Le Roux, D. B., & Parry, D. A. (2023). Cross-domain online vigilance, boundary management and stress among knowledge workers. *South African Journal of Business Management, 54*(1). <https://doi.org/10.4102/sajbm.v54i1.3896>
