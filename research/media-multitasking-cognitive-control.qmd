@@ -1,0 +1,71 @@
+---
+title: "Is media multitasking linked to poorer cognitive control?"
+description-meta: "A meta-analysis of 118 assessments found a small association, clearer in self-reports than in performance on laboratory tasks."
+author: ["Douglas A. Parry", "Daniel B. Le Roux"]
+date: 2021-04-26
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "“Cognitive control in media multitaskers” ten years on: A meta-analysis"
+  container-title: "Cyberpsychology: Journal of Psychosocial Research on Cyberspace"
+  volume: 15
+  issue: 2
+  page: "7"
+  doi: 10.5817/CP2021-2-7
+  url: https://doi.org/10.5817/CP2021-2-7
+google-scholar: true
+---
+
+A preregistered meta-analysis in *Cyberpsychology: Journal of Psychosocial
+Research on Cyberspace*.
+
+## Overview
+
+In 2009 an influential study reported that heavy media multitaskers differ from
+light ones in how well they control their attention and thinking. A decade of
+mixed findings followed. We combined 118 assessments from 46 studies to see
+what the evidence adds up to.
+
+## Key findings
+
+- **The overall association is small.** Heavier media multitaskers showed
+  slightly more difficulty with cognitive control.
+- **It depends on how control is measured.** The association was clearer in
+  self-reports of everyday functioning than in performance on tasks. For tasks it
+  was very small, and not distinguishable from zero after adjusting for possible
+  publication bias.
+- **It depends on which function is measured.** There were small associations for
+  sustained attention, working memory and inhibitory control, and none for
+  managing interference or switching between tasks.
+
+## What it means
+
+The picture was not much clearer than it had been ten years earlier. The
+association is likely to be of little practical importance on its own, and we
+need to understand why the two ways of measuring disagree.
+
+## Read the paper
+
+- [Published article (free to read)](https://doi.org/10.5817/CP2021-2-7)
+- [Preregistration](https://osf.io/yt5n3)
+
+## Abstract
+
+In the decade since Ophir, Nass, and Wagner’s (2009) seminal study numerous
+researchers have investigated possible associations between media multitasking
+and cognitive control. Extending recent reviews, the present study provides a
+synthesis of extant research into this association across measurement approaches
+and cognitive functions. Following a systematic search and selection process, 118
+assessments were included in the meta-analysis. Overall, the pooled effect size
+of the association, across measurement approaches and cognitive control
+functions, is small. This association is moderated both by the measurement
+approach as well as by the outcome variables targeted. These differences are
+tested and explained in detail. Building on the findings, it is recommended that
+research be conducted to determine the sources of heterogeneity in outcomes,
+understand differences between measurement approaches, and address causality and
+theoretical mechanisms. Overall, the review suggests that, ten years on, we are
+no closer to understanding ‘cognitive control in media multitaskers.’
+
+## Citation
+
+Parry, D. A., & Le Roux, D. B. (2021). “Cognitive control in media multitaskers” ten years on: A meta-analysis. *Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 15*(2), Article 7. <https://doi.org/10.5817/CP2021-2-7>

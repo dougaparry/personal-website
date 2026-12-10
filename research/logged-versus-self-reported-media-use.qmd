@@ -1,0 +1,68 @@
+---
+title: "Can people accurately report how much they use digital media?"
+description-meta: "A meta-analysis comparing self-reports with usage logs found only a moderate match, and very few estimates that were close to the logged figure."
+author: ["Douglas A. Parry", "Brittany I. Davidson", "Craig J. R. Sewall", "Jacob T. Fisher", "Hannah Mieczkowski", "Daniel S. Quintana"]
+date: 2021-11-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "A systematic review and meta-analysis of discrepancies between logged and self-reported digital media use"
+  container-title: "Nature Human Behaviour"
+  volume: 5
+  issue: 11
+  page: "1535-1547"
+  doi: 10.1038/s41562-021-01117-5
+  url: https://doi.org/10.1038/s41562-021-01117-5
+google-scholar: true
+---
+
+A preregistered systematic review and meta-analysis in *Nature Human Behaviour*.
+
+## Overview
+
+A great deal of research asks people how much they use digital media. We
+gathered studies that had both these self-reports and records from logs of the
+same behaviour, and asked how well the two agree. The analysis drew on 47
+records and 106 effect sizes.
+
+## Key findings
+
+- **Only a moderate match.** Self-reported and logged use were correlated at
+  *r* = 0.38.
+- **Problematic use scales matched less.** Their correlation with logged use was
+  *r* = 0.25.
+- **Few estimates were close.** Only 3 of 49 comparisons had an average
+  self-report within 5% of the logged average.
+- **No consistent direction.** Studies were split between over-reporting and
+  under-reporting.
+
+## What it means
+
+Self-reports should not be assumed to stand in for actual behaviour. Researchers
+should label them clearly as self-reports, use logging where they can and be
+cautious about conclusions that rest on estimates alone. This matters for
+debates about media use and well-being.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1038/s41562-021-01117-5)
+- [Data, code and materials](https://osf.io/dhx48/)
+
+## Abstract
+
+There is widespread public and academic interest in understanding the uses and
+effects of digital media. Scholars primarily use self-report measures of the
+quantity or duration of media use as proxies for more objective measures, but the
+validity of these self-reports remains unclear. Advancements in data collection
+techniques have produced a collection of studies indexing both self-reported and
+log-based measures. To assess the alignment between these measures, we conducted
+a pre-registered meta-analysis of this research. Based on 106 effect sizes, we
+found that self-reported media use correlates only moderately with logged
+measurements, that self-reports were rarely an accurate reflection of logged
+media use and that measures of problematic media use show an even weaker
+association with usage logs. These findings raise concerns about the validity of
+findings relying solely on self-reported measures of media use.
+
+## Citation
+
+Parry, D. A., Davidson, B. I., Sewall, C. J. R., Fisher, J. T., Mieczkowski, H., & Quintana, D. S. (2021). A systematic review and meta-analysis of discrepancies between logged and self-reported digital media use. *Nature Human Behaviour, 5*(11), 1535–1547. <https://doi.org/10.1038/s41562-021-01117-5>

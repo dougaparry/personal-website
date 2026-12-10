@@ -1,0 +1,87 @@
+---
+title: "What do we mean by remote, virtual and distributed work?"
+description-meta: "A conceptual framework that separates physical distance from reliance on technology, to describe how individuals, teams and organisations work apart."
+author: ["Michael S. Henry", "Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2021-01-22
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Working in a post Covid-19 world: Towards a conceptual framework for distributed work"
+  container-title: "South African Journal of Business Management"
+  volume: 52
+  issue: 1
+  page: "a2155"
+  doi: 10.4102/sajbm.v52i1.2155
+  url: https://doi.org/10.4102/sajbm.v52i1.2155
+google-scholar: true
+---
+
+A conceptual article in the *South African Journal of Business Management*.
+
+## Overview
+
+Telework, remote work, virtual work and distributed work are often used loosely
+and interchangeably. The sudden move to working from home during Covid-19 made
+this more of a problem. We reviewed definitions of these and related terms and
+brought their core ideas together in one framework.
+
+## The main arguments
+
+- **The general terms overlap heavily.** Separating telework, remote work,
+  distributed work and virtual work adds little.
+- **Two ideas are worth keeping apart.** *Distributedness* is how far apart
+  people work and for how much of the time. *Virtuality* is how interdependent
+  their work is and how much of it is coordinated through technology.
+- **Both apply at several levels.** Individuals, teams and organisations can each
+  be described in these terms.
+- **Four factors shape what is possible:** how interdependent tasks are, the
+  nature of the work, the technology available and the need to work at the same
+  time.
+
+## What it means
+
+Managers can use the framework to think through policies on working apart, and
+researchers can use it to say more precisely what kind of setting they studied.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.4102/sajbm.v52i1.2155)
+
+## Abstract
+
+**Purpose:** Against the backdrop of the increased prevalence of telework
+practices as a result of Covid-19, the purpose of the present article is to
+address the conceptual confusion, overlap and ambiguity characterising much of
+the published literature in this domain through the development of an integrated
+conceptual framework describing distributed work practices at various levels of
+organisations.
+
+**Design/methodology/approach:** To develop the framework, a collection of
+definitions for distributed work concepts were systematically selected and
+reviewed. These concepts include telework, remote work, distributed work and
+virtual work, as well as telecommuting, virtual teams, virtual organisations and
+distributed organisations. The reviewed definitions were systematically analysed
+to elicit the key principles underlying each concept, and then integrated to
+produce the conceptual framework.
+
+**Findings:** Our analysis suggests that virtuality and distributedness can be
+defined as distinct continua which, when combined, can be used to describe
+particular work settings. Additionally, we identify four factors which impact
+organisational policy in terms of virtuality and distributedness:
+interdependence of tasks, nature of work, technological environment and temporal
+distance.
+
+**Practical implications:** The framework offers managers a foundation for
+establishing distributed work policies and determining policy implications.
+Additionally, researchers conducting empirical investigations of distributed work
+practices can utilise the framework to differentiate between and describe
+particular work settings.
+
+**Originality/value:** The conceptual integration of virtuality, distributedness
+and organisational levels present a novel and important development. As
+organisations adapt to the effects of the Covid-19 pandemic, the framework we
+propose serves as a useful artefact to support and inform their decision making.
+
+## Citation
+
+Henry, M. S., Le Roux, D. B., & Parry, D. A. (2021). Working in a post Covid-19 world: Towards a conceptual framework for distributed work. *South African Journal of Business Management, 52*(1), Article a2155. <https://doi.org/10.4102/sajbm.v52i1.2155>

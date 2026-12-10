@@ -1,0 +1,73 @@
+---
+title: "Why do students keep drifting onto their phones?"
+description-meta: "Focus groups with 30 students describe a cycle in which media use leads to procrastination, bad feelings and then more media use."
+author: ["Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2021-02-17
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Off-task media use in academic settings: Cycles of self-regulation failure"
+  container-title: "Journal of American College Health"
+  volume: 69
+  issue: 2
+  page: "134-141"
+  doi: 10.1080/07448481.2019.1656636
+  url: https://doi.org/10.1080/07448481.2019.1656636
+google-scholar: true
+---
+
+A qualitative study in the *Journal of American College Health*.
+
+## Overview
+
+Students often use media for unrelated things while they are in class or meant to
+be studying. Many have suggested that they should simply regulate themselves
+better. We held five focus groups with 30 undergraduates in South Africa to
+understand how that goes in practice.
+
+## Key findings
+
+- **Goals pull in different directions.** Students want to do well, and often
+  lower their standard to "good enough" to make room for other things.
+- **Starting is usually a choice.** Many decide to switch after weighing the
+  cost, although habit plays a part.
+- **Stopping is harder.** Once under way, students lose track of time and monitor
+  themselves less.
+- **It can become a cycle.** Procrastinating leads to guilt and stress, which
+  students may ease with more media use, until a deadline forces a return.
+
+## What it means
+
+Telling students to control themselves is unlikely to be enough. Lecturers can
+make the relevance of work clear and explain the costs of switching and how
+platforms hold attention. Students can silence notifications or put devices out
+of sight.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1080/07448481.2019.1656636)
+
+## Abstract
+
+**Objective:** The effects of off-task media use in academic settings on academic
+performance have been widely reported. In response, a range of interventions have
+been proposed. Among these have been calls for the cultivation of more effective
+self-regulation of media use. Against this backdrop, the present study
+investigates students’ self-regulation of off-task media in academic settings.
+
+**Method:** A series of focus groups was conducted involving 30 undergraduate
+students at a large, South African university. A combination of inductive and
+deductive analysis was conducted on the basis of prominent theories of
+self-regulation.
+
+**Results:** The presences of off-task media in academic settings create ongoing
+experiences of goal-conflict and many students become trapped in cycles of
+repeated self-regulation failure, ultimately culminating in procrastination.
+
+**Conclusions:** We refer to this phenomenon as the media procrastination cycle
+and argue that it contributes to negative affect, stress, and anxiety among
+students.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2021). Off-task media use in academic settings: Cycles of self-regulation failure. *Journal of American College Health, 69*(2), 134–141. <https://doi.org/10.1080/07448481.2019.1656636>

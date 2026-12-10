@@ -73,7 +73,12 @@ fmt_authors <- function(a) {
   }
   out <- vapply(people, one, character(1))
   truncated <- FALSE
-  if (length(out) > 10) { out <- c(out[1:10], "et al."); truncated <- TRUE }
+  if (length(out) > 10) {
+    ## Long author lists are cut after ten, but never so that Parry drops out
+    later <- grep("<strong>", out[-(1:10)], value = TRUE)
+    out <- c(out[1:10], if (length(later)) c("&hellip;", later[1]), "et al.")
+    truncated <- TRUE
+  }
   n <- length(out)
   if (n == 1) return(out)
   if (truncated || identical(out[n], "et al."))

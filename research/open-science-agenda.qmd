@@ -1,0 +1,71 @@
+---
+title: "How can communication research become more open?"
+description-meta: "Why findings in communication research may not replicate, and seven open science practices that researchers and journals can adopt."
+author: ["Tobias Dienlin", "Niklas Johannes", "Nicholas David Bowman", "Philipp K. Masur", "Sven Engesser", "Anna Sophie Kümpel", "Josephine Lukito", "Lindsey M. Bier", "Renwen Zhang", "Benjamin K. Johnson", "Richard Huskey", "Frank M. Schneider", "Johannes Breuer", "Douglas A. Parry", "Ivar Vermeulen", "Jacob T. Fisher", "Jaime Banks", "René Weber", "David A. Ellis", "Tim Smits", "James D. Ivory", "Sabine Trepte", "Bree McEwan", "Eike Mark Rinke", "German Neubaum", "Stephan Winter", "Christopher J. Carpenter", "Nicole Krämer", "Sonja Utz", "Julian Unkel", "Xiaohui Wang", "Brittany I. Davidson", "Nuri Kim", "Andrea Stevenson Won", "Emese Domahidi", "Neil A. Lewis", "Claes de Vreese"]
+date: 2021-02-11
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "An agenda for open science in communication"
+  container-title: "Journal of Communication"
+  volume: 71
+  issue: 1
+  page: "1-26"
+  doi: 10.1093/joc/jqz052
+  url: https://doi.org/10.1093/joc/jqz052
+google-scholar: true
+---
+
+An agenda article in the *Journal of Communication*.
+
+## Overview
+
+Large replication projects have shown that many findings in the social sciences
+do not hold up. Communication research uses similar methods and is likely to
+share the problem. We set out why this happens and what the field can do.
+
+## The main arguments
+
+Four things undermine replication: questionable research practices, a preference
+for publishing positive and novel results, studies too small for the effects they
+look for, and ordinary human error. We propose seven responses:
+
+1. Publish materials, data and code.
+2. Preregister studies and submit registered reports.
+3. Conduct replications.
+4. Collaborate.
+5. Foster open science skills.
+6. Adopt guidelines for transparency in journals.
+7. Reward open science practices.
+
+## What it means
+
+The agenda is not all or nothing. Even gradual adoption helps, and researchers,
+journals, funders and universities each have a part. Qualitative research can
+also benefit, although some problems do not apply to it in the same way.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1093/joc/jqz052)
+- [Online appendices](https://osf.io/usy4t/)
+
+## Abstract
+
+In the last 10 years, many canonical findings in the social sciences appear
+unreliable. This so-called “replication crisis” has spurred calls for open
+science practices, which aim to increase the reproducibility, replicability, and
+generalizability of findings. Communication research is subject to many of the
+same challenges that have caused low replicability in other fields. As a result,
+we propose an agenda for adopting open science practices in Communication, which
+includes the following seven suggestions: (1) publish materials, data, and code;
+(2) preregister studies and submit registered reports; (3) conduct replications;
+(4) collaborate; (5) foster open science skills; (6) implement Transparency and
+Openness Promotion Guidelines; and (7) incentivize open science practices.
+Although in our agenda we focus mostly on quantitative research, we also reflect
+on open science practices relevant to qualitative research. We conclude by
+discussing potential objections and concerns associated with open science
+practices.
+
+## Citation
+
+Dienlin, T., Johannes, N., Bowman, N. D., Masur, P. K., Engesser, S., Kümpel, A. S., Lukito, J., Bier, L. M., Zhang, R., Johnson, B. K., Huskey, R., Schneider, F. M., Breuer, J., Parry, D. A., Vermeulen, I., Fisher, J. T., Banks, J., Weber, R., Ellis, D. A., . . . de Vreese, C. (2021). An agenda for open science in communication. *Journal of Communication, 71*(1), 1–26. <https://doi.org/10.1093/joc/jqz052>

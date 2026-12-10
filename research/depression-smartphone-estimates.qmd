@@ -1,0 +1,74 @@
+---
+title: "Does depression change how we estimate our phone use?"
+description-meta: "Among 325 iPhone users, depression was more strongly related to how much people thought they used their phone than to how much they actually did."
+author: ["Craig J. R. Sewall", "Douglas A. Parry"]
+date: 2021-01-01
+date-format: "YYYY"
+citation:
+  type: article-journal
+  title: "The role of depression in the discrepancy between estimated and actual smartphone use: A cubic response surface analysis"
+  container-title: "Technology, Mind, and Behavior"
+  volume: 2
+  issue: 2
+  page: "178-186"
+  doi: 10.1037/tmb0000036
+  url: https://doi.org/10.1037/tmb0000036
+google-scholar: true
+---
+
+An exploratory study in *Technology, Mind, and Behavior*.
+
+## Overview
+
+Much research on phones and mental health asks people how long they spend on
+their devices. Those estimates are often wrong, and the errors may not be random.
+We compared 325 iPhone users' estimates of the past week's use with the figure
+recorded by Apple's Screen Time, and examined how the gap related to depression.
+
+## Key findings
+
+- **Estimates mattered more than logs.** Depression was more strongly associated
+  with estimated use than with recorded use.
+- **Overestimating stood out.** Depression was more associated with
+  overestimating use than with underestimating it.
+- **The pattern depended on how much people used their phones.** The link between
+  depression and inaccuracy appeared stronger at lower levels of use.
+
+## What it means
+
+If people who feel more depressed also tend to overestimate their use, studies
+relying on self-reports may make the link between phone use and depression look
+stronger than it is.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1037/tmb0000036)
+- [Data, code and supplementary materials](https://osf.io/mzywt/)
+
+## Abstract
+
+The association between depression and digital media use (DMU) has received
+substantial research and popular attention in recent years. While meta-analytic
+evidence indicates that there is a small, positive relationship between DMU and
+depression, almost all studies rely on self-report measures of DMU. Evidence
+suggests these measures are poor reflections of usage measures derived from
+digital trace data. Additionally, a recent study showed that the error in
+self-reported DMU is likely biased systematically by factors that are
+fundamental to the effect being investigated: respondents’ volume of use and
+level of depression. The present study harnesses cubic response surface
+analysis—a novel analytical approach in this domain—to advance our understanding
+of how inaccuracies in self-report measures of DMU can be explained by
+respondent attributes, in this case their level of depression and actual iPhone
+usage. A sample of 325 iPhone users provided estimates of their total iPhone use
+over the past week, their actual iPhone use as recorded by the Apple Screen Time
+application, and a measure of their depression. The results of the analysis
+indicate that depression is (a) more strongly associated with estimated than
+device-logged DMU; (b) more associated with overestimating than underestimating
+of DMU; and (c) more associated with inaccuracy at lower versus higher levels of
+DMU. The findings raise important questions concerning the validity of
+conclusions in this area and provide insight into the structure of measurement
+error in self-report estimates of DMU.
+
+## Citation
+
+Sewall, C. J. R., & Parry, D. A. (2021). The role of depression in the discrepancy between estimated and actual smartphone use: A cubic response surface analysis. *Technology, Mind, and Behavior, 2*(2), 178–186. <https://doi.org/10.1037/tmb0000036>

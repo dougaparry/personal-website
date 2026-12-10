@@ -1,0 +1,75 @@
+---
+title: "Is everyday media use linked to students' grades?"
+description-meta: "A survey of 1,445 students in South Africa, Botswana and Namibia found weak links between media use, online vigilance and academic performance."
+author: ["Daniel B. Le Roux", "Douglas A. Parry", "Angelina Totolo", "Gloria Iyawa", "Jacques Holloway", "Andrew Prenter", "Liam Botha"]
+date: 2021-01-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Media multitasking, online vigilance and academic performance among students in three Southern African countries"
+  container-title: "Computers & Education"
+  volume: 160
+  page: "104056"
+  doi: 10.1016/j.compedu.2020.104056
+  url: https://doi.org/10.1016/j.compedu.2020.104056
+google-scholar: true
+---
+
+An exploratory survey in *Computers & Education*.
+
+## Overview
+
+Using media while studying is known to hurt learning. Less is clear about media
+use in general. We surveyed 1,445 students in South Africa, Botswana and Namibia
+about their media use, media multitasking, online vigilance (how preoccupied
+they are with what is happening online) and academic performance.
+
+## Key findings
+
+- **The links with performance were weak.** Media use and online vigilance
+  together accounted for about 9% of the differences in reported grades.
+- **Multitasking mattered more than time.** Among the media use measures, media
+  multitasking was the strongest predictor of lower performance. Instant
+  messaging went with slightly higher performance.
+- **Online vigilance added little** beyond what media use already explained.
+- **The countries differed.** The measures accounted for far more of the
+  differences in Namibia (27%) than in South Africa (4%), for reasons we could
+  not determine.
+
+## What it means
+
+General use of online media may not be especially harmful to students' academic
+performance, but we also found little sign that it helps. How people switch
+between media may matter more than how long they spend on them.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1016/j.compedu.2020.104056)
+
+## Abstract
+
+High levels of Internet-based media use is a defining feature of behaviour among
+university students. A growing body of evidence indicates, firstly, that their
+learning activities are characterised by frequent switching between academic
+content and online media, and, secondly, that this form of behaviour is
+negatively associated with academic outcomes. It is less clear, however, whether
+media use and media multitasking in general is associated with academic
+performance. In the present study we adopted an exploratory frame and a
+survey-based methodology to investigate this relationship among students from
+three countries in Southern Africa. In addition to self-reported media use
+measures, we investigated the predictive capacity of online vigilance on
+academic performance. Online vigilance is a novel construct which describes
+individual differences in users’ cognitive orientation to online connectedness,
+their attention to and integration of online-related cues and stimuli, and their
+prioritisation of online communication. Our findings (n = 1445) indicate a weak,
+negative association between self-reported media use measures and academic
+performance, as well as online vigilance and academic performance. Combined,
+media use and online vigilance predict 9% of variance in academic performance for
+our full sample. However, when considering only Namibian students (n = 402), they
+predict 27% of variance. The study findings raise important questions relating to
+concerns over the potential impacts of general media use behaviours on academic
+performance among university students.
+
+## Citation
+
+Le Roux, D. B., Parry, D. A., Totolo, A., Iyawa, G., Holloway, J., Prenter, A., & Botha, L. (2021). Media multitasking, online vigilance and academic performance among students in three Southern African countries. *Computers & Education, 160*, Article 104056. <https://doi.org/10.1016/j.compedu.2020.104056>
