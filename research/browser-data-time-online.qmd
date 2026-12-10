@@ -1,0 +1,68 @@
+---
+title: "Does how much we browse explain wanting to cut back?"
+description-meta: "Browser data from 8,094 Firefox users showed only very small links between how people used the web and whether they wanted to spend more or less time online."
+author: ["Jesse D. McCrosky", "Douglas A. Parry", "Craig J. R. Sewall", "Amy Orben"]
+date: 2023-01-01
+date-format: "YYYY"
+citation:
+  type: article-journal
+  title: "Using browser data to understand desires to spend time online"
+  container-title: "Technology, Mind, and Behavior"
+  volume: 4
+  issue: 1
+  page: "17-27"
+  doi: 10.1037/tmb0000095
+  url: https://doi.org/10.1037/tmb0000095
+google-scholar: true
+---
+
+A preregistered study in *Technology, Mind, and Behavior*.
+
+## Overview
+
+Many people say they want to manage their time online. We tested whether this is
+related to how they actually use their browser. Working with Mozilla, we linked
+survey answers from 8,094 Firefox users to a week of data recorded by the
+browser, covering active days and hours, pages and sites visited, and how
+intensively and widely people browsed.
+
+## Key findings
+
+- **Links were very small.** None of the six measures told us much about whether
+  someone wanted to spend more or less time online.
+- **Active days stood out slightly.** People who used the browser on more days
+  were a little more likely to want more time online, not less.
+- **Most people were not pushing either way.** The most common answer to both
+  questions was neither agree nor disagree.
+
+## What it means
+
+Simple totals of browser use are unlikely to explain who wants to change their
+habits. What people do online, why and in what context may matter more. The study
+also shows the care needed when data collected by companies are reused for
+research.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1037/tmb0000095)
+- [Preregistration](https://osf.io/6wduk/)
+- [Materials and analysis code](https://osf.io/p3j7v/)
+
+## Abstract
+
+There is growing recognition that many people feel the need to regulate their use
+of the internet and other digital technologies to support their well-being. In
+this study, we used Mozilla Firefox browser telemetry to investigate the role
+played by various usage factors in desires to regulate time spent online. In
+particular, we investigated how six metrics pertaining to time spent on the
+internet, and the diversity and intensity of use, predict participants’ (n =
+8,094) desires to spend more or less time online. Across all six metrics, we did
+not find evidence for a relationship between browser usage metrics and
+participants wanting to spend more or less time online. This finding was robust
+across various analytical pathways. The study highlights a number of
+considerations and concerns that need to be addressed in future industry–academia
+collaborations that draw on trace data or usage telemetry.
+
+## Citation
+
+McCrosky, J., Parry, D. A., Sewall, C. J. R., & Orben, A. (2023). Using browser data to understand desires to spend time online. *Technology, Mind, and Behavior, 4*(1), 17–27. <https://doi.org/10.1037/tmb0000095>

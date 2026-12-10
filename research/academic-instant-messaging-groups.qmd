@@ -1,0 +1,79 @@
+---
+title: "Do study chat groups help or harm students?"
+description-meta: "A survey of 1,752 students on academic WhatsApp groups found that they are very common, but only weakly related to performance and stress."
+author: ["Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2022-01-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "An exploratory investigation of the use and effects of academic instant messaging groups among university students"
+  container-title: "Education and Information Technologies"
+  volume: 27
+  issue: 1
+  page: "1055-1080"
+  doi: 10.1007/s10639-021-10631-y
+  url: https://doi.org/10.1007/s10639-021-10631-y
+google-scholar: true
+---
+
+An exploratory survey in *Education and Information Technologies*.
+
+## Overview
+
+Students increasingly organise their studies through WhatsApp groups. We
+compared three kinds: groups run by teaching staff, groups that students set up
+for a whole class and small study groups. We surveyed 1,752 undergraduates in
+South Africa in November 2020, when teaching was online.
+
+## Key findings
+
+- **The groups are everywhere.** About 95% used class groups, 82% study groups
+  and 51% groups run by staff.
+- **Mostly reading.** Far more students read messages than posted or shared
+  files.
+- **Study groups were valued most.** Many students felt these helped their
+  performance and eased stress.
+- **Measured links were very small.** Study group participation went with
+  slightly better performance and slightly more stress, and staff-run group
+  participation with slightly lower performance.
+- **Some link with belonging.** Class and study group participation went with a
+  somewhat stronger sense of being part of a learning community.
+
+## What it means
+
+On this evidence, these groups are neither particularly useful nor particularly
+harmful for performance or stress. We see no reason to discourage students from
+using them, and we question whether staff should be expected to run them, given
+the pressure to be always available.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1007/s10639-021-10631-y)
+- [Data, materials and code](https://osf.io/t576r/)
+- [Preanalysis plan](https://osf.io/pd42h/)
+
+## Abstract
+
+The use of instant messaging groups for various academic purposes is a rising,
+but largely understudied, trend in higher education institutions. In the present
+study we investigate the use purposes and outcomes of three types of academic
+instant messaging groups or AIMGs. Formal AIMGs are created and managed by
+teaching staff, class AIMGs are created by students and joined by all members of
+a particular class, and study AIMGs are smaller groups created by students that
+know each other personally or collaborate in group assignments. To advance
+understanding of the role of these groups in students’ wellbeing and academic
+development, we pose research questions concerning their associations with
+academic performance, academic stress, and students’ course experiences. We adopt
+an exploratory frame and survey methodology to collect data from a large sample
+of undergraduate students (n = 1752). Our findings indicate that, at the
+institution where data were collected, high rates of AIMG participation is the
+norm, with class AIMGs emerging as particularly popular. We find statistically
+significant interaction between formal and study AIMGs and academic performance,
+as well as between study AIMGs and academic stress. Participation in these groups
+also predicts students’ social experience of a learning community, as well as
+their perception of the teaching they receive. Throughout, however, the observed
+effects are small and their practical significance is questioned.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2022). An exploratory investigation of the use and effects of academic instant messaging groups among university students. *Education and Information Technologies, 27*(1), 1055–1080. <https://doi.org/10.1007/s10639-021-10631-y>

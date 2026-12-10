@@ -1,0 +1,93 @@
+---
+title: "Why is it harder for some people to switch off from online life?"
+description-meta: "In a survey of 812 students, a tendency to ruminate explained more about preoccupation with online life than how much people reported using media."
+author: ["Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2022-01-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Investigating predictors of online vigilance among university students"
+  container-title: "Information Technology & People"
+  volume: 35
+  issue: 1
+  page: "27-45"
+  doi: 10.1108/ITP-04-2020-0226
+  url: https://doi.org/10.1108/ITP-04-2020-0226
+google-scholar: true
+---
+
+An exploratory survey in *Information Technology & People*.
+
+## Overview
+
+Online vigilance describes how much people think about, monitor and react to
+what is happening online. We asked whether it is explained by how much students
+use media, or also by who they are. We surveyed 812 undergraduates in South
+Africa about their media use, emotional intelligence, tendency to ruminate and
+distress about their identity.
+
+## Key findings
+
+- **Media use explained only a little.** Daily phone time, types of media use and
+  media multitasking together accounted for about 13% of the differences between
+  students.
+- **Personal characteristics added more.** Including them raised this to about
+  28%.
+- **Rumination mattered most.** Students who tend to turn thoughts over
+  repeatedly reported more online vigilance. Identity distress also played a
+  part.
+- **Emotional intelligence did not add much** once the other factors were taken
+  into account.
+
+## What it means
+
+How long someone spends on their phone says relatively little about how
+preoccupied they are with their online life. Work on disconnection and
+well-being may need to consider people's thinking styles as well as their screen
+time.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1108/ITP-04-2020-0226)
+- [Data and analysis script](https://osf.io/53uvj/)
+- [Survey materials](https://osf.io/k862z/)
+
+## Abstract
+
+**Purpose:** Online vigilance is a novel construct which describes individual
+differences in users’ cognitive orientation to online connectedness, their
+attention to and integration of online-related cues and stimuli and their
+prioritisation of online communication. Its proponents argue that it is acquired
+through the processes of instrumental and attentional training that underlie
+media use behaviours. The purpose of the present study is to investigate the role
+of three personal characteristics (emotional intelligence, rumination and
+identity distress) as predictors of online vigilance in addition to media use
+behaviour.
+
+**Design/methodology/approach:** The authors adopted an exploratory frame and
+followed a survey methodology to collect data among a sample of university
+students (n = 812). The resulting data were analysed through a hierarchical
+multiple regression process in which four models were considered.
+
+**Findings:** The findings indicate that while media use behaviours (daily
+smartphone use, social media use, messaging, video watching and media
+multitasking) predict online vigilance, their combined effect is weak. However,
+when considering these behaviours in combination with trait rumination and
+identity distress, a moderate effect is observable.
+
+**Research limitations/implications:** While the findings do not permit causal
+inference, it suggests that two personal characteristics, trait rumination and
+identity distress, play an important role in determining an individual’s tendency
+or ability to psychologically disconnect from their online spheres. This provides
+an initial step towards the theorisation of online vigilance and the
+identification of individuals who may be at risk of acquiring it.
+
+**Originality/value:** Online vigilance is a novel construct which has only been
+investigated in a small number of studies. However, its emphasis on
+psychological connectedness presents a unique and important development in the
+context of permanently online, permanently connected living. The present study is
+the first to explore its association with personal characteristics.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2022). Investigating predictors of online vigilance among university students. *Information Technology & People, 35*(1), 27–45. <https://doi.org/10.1108/ITP-04-2020-0226>

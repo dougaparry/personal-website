@@ -1,0 +1,72 @@
+---
+title: "Do digital wellbeing apps help people manage their phone use?"
+description-meta: "A survey of 1,849 students and follow-up interviews on who uses digital wellbeing apps, why they keep using them and what they think the apps do."
+author: ["Douglas A. Parry", "Daniel B. Le Roux", "Joshua Morton", "Ruth Pons", "Ruan Pretorius", "Andre Schoeman"]
+date: 2023-02-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Digital wellbeing applications: Adoption, use and perceived effects"
+  container-title: "Computers in Human Behavior"
+  volume: 139
+  page: "107542"
+  doi: 10.1016/j.chb.2022.107542
+  url: https://doi.org/10.1016/j.chb.2022.107542
+google-scholar: true
+---
+
+A mixed-methods study in *Computers in Human Behavior*.
+
+## Overview
+
+Phones now come with tools that show how much we use them and let us set limits.
+We asked university students in South Africa whether they use these tools and
+similar apps, why, and what they get from them. We surveyed 1,849 students in
+mid-2020 and interviewed some of those who use the tools.
+
+## Key findings
+
+- **Most knew about the tools, fewer used them.** About 80% were aware of them
+  and 37% used them, only 9% regularly.
+- **Wanting information and change went with deeper use.** Curiosity about one's
+  own use, wanting to align it with goals and wanting to change it all predicted
+  how far people built the tools into daily life.
+- **No difference in reported phone time.** Users and non-users reported spending
+  similar amounts of time on their phones.
+- **Views on usefulness were mixed.** Most users found the data interesting, but
+  only about half said the tools helped them change their behaviour or stay on
+  task.
+- **Two styles of use.** Interviews suggested an active group who check and set
+  limits, and a larger passive group who glance at weekly reports.
+
+## What it means
+
+Installing a tool is unlikely to be enough. It seemed to help most when people
+already had a goal and were motivated to act on what they saw. Many students also
+managed their phones in other ways, such as putting them out of reach.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1016/j.chb.2022.107542)
+- [Materials, data and analysis code](https://osf.io/9ry6t)
+- [Preregistration](https://osf.io/n3c2p)
+
+## Abstract
+
+Increasingly, mobile applications, services, and features enable people to
+monitor and regulate their smartphone use in the support of their digital
+wellbeing. Herein we report a mixed-method study involving the collection of both
+quantitative and qualitative data from a student sample conducted with the aim of
+investigating, firstly, the adoption of applications and features designed to
+support digital wellbeing, secondly, the factors that influence the continued use
+of such applications and, thirdly, the effects users perceive these applications
+to have on their digital wellbeing. The outcomes of this study highlight the
+importance of individual motivations and the need to understand digital wellbeing
+as more than simply the use of an application or tool but, rather a subjective
+consideration of the place of digital media in an individual’s life. The present
+study provides a rich descriptive account of the temporal variability,
+person-specificity, and device-contingent nature of digital wellbeing.
+
+## Citation
+
+Parry, D. A., Le Roux, D. B., Morton, J., Pons, R., Pretorius, R., & Schoeman, A. (2023). Digital wellbeing applications: Adoption, use and perceived effects. *Computers in Human Behavior, 139*, Article 107542. <https://doi.org/10.1016/j.chb.2022.107542>

@@ -1,0 +1,69 @@
+---
+title: "How can students manage digital distraction in class?"
+description-meta: "A book chapter using theories of self-regulation to explain digital distraction in college classrooms and the strategies students can use to manage it."
+author: ["Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2022-01-01
+date-format: "YYYY"
+citation:
+  type: chapter
+  title: "The role of self-regulation in experiences of digital distraction in college classrooms"
+  container-title: "Digital distractions in the college classroom"
+  editor: ["Abraham E. Flanigan", "Jackie H. Kim"]
+  publisher: "IGI Global"
+  page: "92-119"
+  doi: 10.4018/978-1-7998-9243-4.ch005
+  url: https://doi.org/10.4018/978-1-7998-9243-4.ch005
+google-scholar: true
+---
+
+A chapter in *Digital Distractions in the College Classroom*.
+
+## Overview
+
+Students often face a conflict between following a lecture and attending to what
+is happening online. We look at this conflict through theories of
+self-regulation. We treat digital distraction as a shift of attention or
+behaviour towards digital media, whether it is deliberate or automatic.
+
+## The main arguments
+
+- **Attention can leave without a click.** Students can be preoccupied with their
+  online lives even when they are not touching a device.
+- **Distraction can be a choice.** One model sees self-control as weighing the
+  value of each option, which shifts with interest, norms, class design and
+  timing.
+- **It can also feel automatic.** Habit can make media use feel involuntary.
+- **Strategies work at different points.** Students can choose where and with
+  whom they sit, change their devices, redirect attention or rethink the
+  temptation, or try to resist it.
+
+## What it means
+
+Acting early is likely to work better than relying on willpower: for example,
+putting a phone away or silencing notifications before class. Clear academic
+goals matter, because without them there is little reason to use any of these
+strategies.
+
+## Read the paper
+
+- [Published chapter](https://doi.org/10.4018/978-1-7998-9243-4.ch005)
+
+## Abstract
+
+The chapter investigates digital distraction in college classrooms from the
+perspective of self-regulation theory. To this end, the chapter commences with a
+brief analysis of the distinction between behavioural and cognitive shifts in
+attention, the role of intentionality in digital distraction, and the concept of
+online vigilance. Thereafter the general premises of self-regulation theory are
+described, and prominent theoretical models that have emerged in this domain are
+briefly outlined. Two models deemed particularly applicable to digital
+distraction are selected from these. The first is the value-based choice model
+which frames self-regulation as a process of deliberative decision-making which
+foregoes action taking. The second is the process model which emphasises the
+strategies individuals employ to prevent goal conflict. Both models are described
+before being applied as interpretive lenses to analyse key findings from
+empirical studies of digital distraction.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2022). The role of self-regulation in experiences of digital distraction in college classrooms. In A. E. Flanigan & J. H. Kim (Eds.), *Digital distractions in the college classroom* (pp. 92–119). IGI Global. <https://doi.org/10.4018/978-1-7998-9243-4.ch005>

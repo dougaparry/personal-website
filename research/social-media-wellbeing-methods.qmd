@@ -1,0 +1,67 @@
+---
+title: "How can research on social media and well-being do better?"
+description-meta: "Five methodological developments that could clarify whether, how and for whom social media use affects well-being, and the challenges each one brings."
+author: ["Douglas A. Parry", "Jacob T. Fisher", "Hannah Mieczkowski", "Craig J. R. Sewall", "Brittany I. Davidson"]
+date: 2022-06-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Social media and well-being: A methodological perspective"
+  container-title: "Current Opinion in Psychology"
+  volume: 45
+  page: "101285"
+  doi: 10.1016/j.copsyc.2021.11.005
+  url: https://doi.org/10.1016/j.copsyc.2021.11.005
+google-scholar: true
+---
+
+A review article in *Current Opinion in Psychology*.
+
+## Overview
+
+Despite a large body of research, it is still hard to say how social media use
+relates to well-being. Part of the reason is that social media are difficult to
+study, and part is the methods researchers have chosen. We review five
+developments that could help.
+
+## The main arguments
+
+- **Go beyond one-off surveys.** Experiments and studies that follow people over
+  time can say more about cause and change.
+- **Measure behaviour.** Logged data can be more accurate than people's own
+  estimates, although they bring technical and ethical problems.
+- **Look at how, not just how much.** Time spent tells us little compared with
+  what people do and see.
+- **Expect effects to differ.** Averages can hide wide variation between people.
+- **Build clearer theory and models.** Formal modelling and machine learning can
+  help, if used carefully.
+
+## What it means
+
+These developments could move the field towards knowing whether, how and for whom
+social media use matters. Most had seen limited uptake when we wrote. Progress
+also needs open research practices and collaboration across disciplines and with
+industry.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1016/j.copsyc.2021.11.005)
+- [Preprint (free to read)](https://doi.org/10.31234/osf.io/exhru)
+
+## Abstract
+
+Due to the methodological challenges inherent in studying social media use (SMU),
+as well as the methodological choices that have shaped research into the effects
+of SMU on well-being, clear conclusions regarding relationships between SMU and
+well-being remain elusive. We provide a review of five methodological
+developments poised to provide increased understanding in this domain: (a)
+increased use of longitudinal and experimental designs; (b) the adoption of
+behavioural (rather than self-report) measures of SMU; (c) focusing on more
+nuanced aspects of SMU; (d) embracing effect heterogeneity; and (e) the use of
+formal modelling and machine learning. We focus on how these advances stand to
+bring us closer to understanding relations between SMU and well-being, as well
+as the challenges associated with these developments.
+
+## Citation
+
+Parry, D. A., Fisher, J. T., Mieczkowski, H., Sewall, C. J. R., & Davidson, B. I. (2022). Social media and well-being: A methodological perspective. *Current Opinion in Psychology, 45*, Article 101285. <https://doi.org/10.1016/j.copsyc.2021.11.005>
