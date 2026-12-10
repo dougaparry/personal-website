@@ -2,7 +2,7 @@
 title: "Do digital media change how willing we are to make an effort?"
 description-meta: "A framework proposing that digital media may affect cognition mainly by changing how we value mental effort, rather than by reducing our capacity."
 author: ["Wisnu Wiradhany", "Douglas Parry", "Jaan Aru"]
-date: 2026-07-01
+date: 2026-08-01
 date-format: "MMMM YYYY"
 citation:
   type: article-journal

@@ -2,7 +2,7 @@
 title: "Can augmented reality shield learners from distraction?"
 description-meta: "In an experiment with 32 students, augmented reality made distractions feel less intrusive but did not protect vocabulary learning from them."
 author: ["Klen Čopič Pucihar", "Karolina Trajkovska", "Maheshya Weerasinghe", "Ali Waqas", "Douglas A. Parry", "Daniel B. le Roux", "Matjaž Kljun"]
-date: 2026-03-04
+date: 2026-11-17
 date-format: "MMMM YYYY"
 citation:
   type: article-journal

@@ -2,7 +2,7 @@
 title: "Does seeing others share make us share more on social media?"
 description-meta: "Two preregistered experiments show that when most posts in a feed show faces, people see sharing their own face as normal and are more willing to do it."
 author: ["Philipp K. Masur", "Douglas A. Parry"]
-date: 2026-06-25
+date: 2026-09-01
 date-format: "MMMM YYYY"
 citation:
   type: article-journal

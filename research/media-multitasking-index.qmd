@@ -1,0 +1,75 @@
+---
+title: "Should researchers stop using the Media Multitasking Index?"
+description-meta: "The most widely used measure of media multitasking has serious problems of validity and theory. We argue it is time to move on."
+author: ["Douglas A. Parry", "Jacob T. Fisher"]
+date: 2026-07-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Is It Time to Abandon the Media Multitasking Index?"
+  container-title: "Journal of Media Psychology"
+  volume: 38
+  issue: 4
+  page: "223-234"
+  doi: 10.1027/1864-1105/a000470
+  url: https://doi.org/10.1027/1864-1105/a000470
+google-scholar: true
+---
+
+A theoretical article in the *Journal of Media Psychology*.
+
+## Overview
+
+For over a decade, most research linking media multitasking to attention and
+thinking has relied on one questionnaire-based score, the Media Multitasking
+Index (MMI). We ask whether it is still fit for that purpose. Our answer is that
+it is not.
+
+## The main arguments
+
+- **It rests on guesswork.** People are asked to estimate hours of use and how
+  often they combine media, and such estimates tend to be inaccurate.
+- **It misses common behaviour.** It leaves out multitasking with non-media
+  activities, switching within one device, and many media that are central today.
+- **It does not measure amount.** Someone who rarely uses media, but combines
+  many at once when they do, can score higher than someone who multitasks nearly
+  all day with fewer.
+- **It treats all combinations alike.** Listening to music while reading and
+  juggling messages and videos make different demands, but one score hides this.
+
+## What it means
+
+Earlier findings are not necessarily wrong, but they deserve healthy scepticism
+and replication. Future work should say how a particular behaviour could affect a
+particular ability, and measure that behaviour, for example through experiments,
+device logs or experience sampling.
+
+## Limitations
+
+This is a critical argument rather than a new empirical test. Several of the
+concerns, such as how much the length of the questionnaire affects answers, still
+need to be examined directly. Alternatives have their own problems.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1027/1864-1105/a000470)
+
+## Abstract
+
+For over a decade, the media multitasking index (MMI) has been the de facto
+standard measure for media multitasking. Thousands of studies in communication
+and adjacent disciplines have used the measure to investigate the relationship
+between media multitasking and cognitive functioning. In this paper we pose one
+central question: Is it time to abandon the MMI as a valid measure of individual
+differences in media multitasking? To answer this question, we highlight a
+selection of practical, methodological, and theoretical concerns regarding the
+validity and usefulness of the MMI for indexing media multitasking. Thereafter,
+we outline a research agenda to evaluate the veracity of these concerns and to
+advance the development of new measures of media multitasking and the adoption of
+new research designs. In doing so, we aim to integrate disjointed perspectives
+and stimulate new, improved theoretical and methodological practices in media
+multitasking research.
+
+## Citation
+
+Parry, D. A., & Fisher, J. T. (2026). Is it time to abandon the media multitasking index? *Journal of Media Psychology, 38*(4), 223–234. <https://doi.org/10.1027/1864-1105/a000470>

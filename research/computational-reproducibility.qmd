@@ -1,0 +1,88 @@
+---
+title: "Can other researchers actually use what gets shared?"
+description-meta: "We tried to run the data, code, materials and software from 200 papers in Behavior Research Methods. A journal policy change helped, but only partly."
+author: ["David A. Ellis", "John Towse", "Olivia Brown", "Alicia Cork", "Brittany I. Davidson", "Sophie Devereux", "Joanne Hinds", "Matthew Ivory", "Sophie Nightingale", "Douglas A. Parry", "Lukasz Piwek", "Heather Shaw", "Andrea S. Towse"]
+date: 2024-12-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Assessing computational reproducibility in Behavior Research Methods"
+  container-title: "Behavior Research Methods"
+  volume: 56
+  issue: 8
+  page: "8745-8760"
+  doi: 10.3758/s13428-024-02501-5
+  url: https://doi.org/10.3758/s13428-024-02501-5
+google-scholar: true
+---
+
+A registered report study in *Behavior Research Methods*.
+
+## Overview
+
+Sharing data and code only helps if someone else can use them. Pairs of
+researchers tried to get the shared resources from papers in *Behavior Research
+Methods* working, within an hour, and rated how complete and reusable they were.
+We compared papers from before and after the journal tightened its policy in
+2020. The analysis covered 200 papers.
+
+## Key findings
+
+- **Completeness improved.** Resources shared after the policy change were more
+  complete.
+- **Other gains were less clear.** Reusability and the time needed to get things
+  working improved on average, but not significantly.
+- **Few met the highest standard.** Only 16 papers (8%) scored top marks for both
+  completeness and reusability.
+- **Ageing may have slowed.** Older resources were harder to use, and this decline
+  was weaker for papers published under the new policy.
+
+## What it means
+
+Journal policies can help, but asking authors to share is not the same as making
+work usable. Clear documentation, stable repositories and recognition for
+maintaining resources all matter. The paper sets out five recommendations.
+
+## Limitations
+
+This is one journal. Newer papers have had less time to decay, so the apparent
+protective effect of the policy needs longer follow-up. Coders may also have
+improved with practice, and success sometimes depended on their own computers and
+skills. Authors were not contacted for help.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.3758/s13428-024-02501-5)
+- [Preregistration, data, materials and code](https://osf.io/3ygua/)
+
+## Abstract
+
+Psychological science has thrived thanks to new methods and innovative practices.
+Journals, including Behavior Research Methods (BRM), continue to support the
+dissemination and evaluation of research assets including data,
+software/hardware, statistical code, and databases of stimuli. However, such
+research assets rarely allow for computational reproducibility, meaning they are
+difficult to reuse. Therefore, in this preregistered report, we explore how BRM’s
+authors and BRM structures shape the landscape of functional research assets. Our
+broad research questions concern: (1) How quickly methods and analytical
+techniques reported in BRM can be used and developed further by other scientists;
+(2) Whether functionality has improved following changes to BRM journal policy in
+support of computational reproducibility; (3) Whether we can disentangle such
+policy changes from changes in reproducibility over time. We randomly sampled
+equal numbers of papers (N = 204) published in BRM before and after the
+implementation of policy changes. Pairs of researchers recorded how long it took
+to ensure assets (data, software/hardware, statistical code, and materials) were
+fully operational. They also coded the completeness and reusability of the assets.
+While improvements were observed in all measures, only changes to completeness
+were altered significantly following the policy changes (d = .37). The effects
+varied between different types of research assets, with data sets from
+surveys/experiments showing the largest improvements in completeness and
+reusability. Perhaps more importantly, changes to policy do appear to have
+improved the life span of research products by reducing natural decline. We
+conclude with a discussion of how, in the future, research and policy might
+better support computational reproducibility within and beyond psychological
+science.
+
+## Citation
+
+Ellis, D. A., Towse, J., Brown, O., Cork, A., Davidson, B. I., Devereux, S., Hinds, J., Ivory, M., Nightingale, S., Parry, D. A., Piwek, L., Shaw, H., & Towse, A. S. (2024). Assessing computational reproducibility in Behavior Research Methods. *Behavior Research Methods, 56*(8), 8745–8760. <https://doi.org/10.3758/s13428-024-02501-5>

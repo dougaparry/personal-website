@@ -1,0 +1,74 @@
+---
+title: "Can South African researchers still study social media?"
+description-meta: "Platforms have been closing off access to their data. A commentary on what that means for South African research, and how the EU's Digital Services Act might help."
+author: ["Douglas A. Parry"]
+date: 2024-03-27
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Without access to social media platform data, we risk being left in the dark"
+  container-title: "South African Journal of Science"
+  volume: 120
+  issue: "3/4"
+  doi: 10.17159/sajs.2024/17008
+  url: https://doi.org/10.17159/sajs.2024/17008
+google-scholar: true
+---
+
+A commentary in the *South African Journal of Science*.
+
+## Overview
+
+Data from social media platforms help researchers study problems such as
+misinformation, election interference, polarisation and effects on well-being.
+Many platforms have now restricted or removed the access that made this work
+possible. In this commentary I set out why that matters for South Africa and
+start a conversation about what to do.
+
+## The main arguments
+
+- **South Africa was already behind.** Research in South Africa, and the Global
+  South more generally, has made much less use of platform data than research in
+  the Global North.
+- **The alternatives do not fill the gap.** Self-reports, web scraping, browser
+  extensions, data donation and direct partnerships either give weaker data or
+  are open to very few researchers.
+- **The EU has set an example.** Article 40 of the Digital Services Act requires
+  very large platforms to give vetted researchers access to data for studying
+  systemic risks in the European Union.
+- **South Africa could build on it.** I propose lobbying for similar regulation,
+  working with EU stakeholders so that access can extend to researchers here,
+  and, in the meantime, collaborating with researchers in the EU.
+
+## What it means
+
+Without access to platform data, South African researchers have little means of
+studying online behaviour and its risks at scale. Besides regulation, shared
+infrastructure for data donation or research consortia could help. Any of these
+needs input from several disciplines and careful handling of privacy.
+
+## Limitations
+
+This is an argument rather than an empirical study. It was written in early 2024,
+when the rules for putting the Digital Services Act into practice were still
+being worked out. Whether researchers outside the EU can use it depends on how
+those rules are interpreted.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.17159/sajs.2024/17008)
+
+## Significance statement
+
+Social media data are essential for studying human behaviour and understanding
+potential systemic risks. Social media platforms have, however, begun to remove
+access to these data. In response, other countries and regions have implemented
+legislation that compels platforms to provide researchers with data access. In
+South Africa, we have lagged behind the Global North when it comes to using
+platform data in our research and, given the recent access restrictions, we risk
+being left behind. In this Commentary, I call attention to this critical issue
+and initiate a conversation about access to social media data in South Africa.
+
+## Citation
+
+Parry, D. A. (2024). Without access to social media platform data, we risk being left in the dark. *South African Journal of Science, 120*(3/4), Article 17008. <https://doi.org/10.17159/sajs.2024/17008>

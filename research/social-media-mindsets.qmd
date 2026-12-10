@@ -1,0 +1,80 @@
+---
+title: "Do our beliefs about social media matter for well-being?"
+description-meta: "In a study of 1,858 South African students, feeling in control of social media use was consistently linked to better well-being."
+author: ["Douglas A. Parry", "Bronwyne Coetzee"]
+date: 2025-07-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Do mindsets really matter? A second look at how perceptions of social media experiences relate to well-being"
+  container-title: "Journal of Computer-Mediated Communication"
+  volume: 30
+  issue: 4
+  doi: 10.1093/jcmc/zmaf011
+  url: https://doi.org/10.1093/jcmc/zmaf011
+google-scholar: true
+---
+
+A preregistered study in the *Journal of Computer-Mediated Communication*.
+
+## Overview
+
+Researchers have proposed that two beliefs shape how social media affects us:
+whether we feel in control of our use (agency) and whether we see its effects as
+good or bad (valence). We tested these claims with 1,858 South African students,
+using both their own estimates of use and, for 1,506 of them, data from their
+phones.
+
+## Key findings
+
+- **Feeling in control went with better well-being.** Students who felt more in
+  control reported less depression, anxiety and stress, and greater life
+  satisfaction.
+- **Seeing social media positively mattered much less.** It was linked to
+  slightly lower anxiety, but not to depression, stress or life satisfaction.
+- **Beliefs tracked estimates more than behaviour.** Links with students' own
+  estimates of use were generally stronger than links with use recorded by their
+  phones.
+- **Mixed evidence on protection.** The idea that these beliefs change how time on
+  social media affects well-being was supported mainly for self-reported time,
+  and only patchily for recorded use.
+
+## What it means
+
+A sense of control seems more closely tied to well-being than either time spent
+or opinions about social media. It remains unclear whether "agency" is more than
+ordinary self-control under a new name.
+
+## Limitations
+
+The data were collected at one point in time, so they cannot show that feeling in
+control causes better well-being; the reverse is also possible. Participants came
+from one university, and phone data were collected differently for iPhone and
+Android users.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1093/jcmc/zmaf011)
+- [Preregistration](https://osf.io/jp4vx)
+- [Data, materials and analysis scripts](https://osf.io/extpq/)
+
+## Abstract
+
+Building on the idea that subjective evaluations of social media use (SMU) may
+shape well-being effects, this study investigated how two “social media
+mindsets”, agency (perceived control over SMU) and valence (perceived effects of
+SMU), relate to self-reported and logged SMU, and four well-being indicators
+(depression, anxiety, stress, and life satisfaction) in a South African sample of
+young adults (N = 1,858; M age = 21.01). Agency mindsets were negatively
+correlated with SMU and positively with well-being, while valence mindsets were
+associated with higher SMU but not with well-being. Logged SMU showed weaker
+associations with mindsets and well-being than self-reported SMU, suggesting
+differences between perceived and actual behavior. The findings replicate,
+extend, and in some cases contradict prior research, emphasizing how users’ sense
+of control is more important for well-being than SMU duration or perceptions of
+its effects, and that more work is needed to understand whether the “mindsets”
+concept is fruitful.
+
+## Citation
+
+Parry, D. A., & Coetzee, B. (2025). Do mindsets really matter? A second look at how perceptions of social media experiences relate to well-being. *Journal of Computer-Mediated Communication, 30*(4), Article zmaf011. <https://doi.org/10.1093/jcmc/zmaf011>

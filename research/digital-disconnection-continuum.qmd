@@ -1,0 +1,72 @@
+---
+title: "What are researchers studying when they study digital disconnection?"
+description-meta: "Researchers study stepping back from digital media in very different ways. A continuum for locating those approaches and connecting them."
+author: ["Morgan Quinn Ross", "Alicia Gilbert", "Julius Klingelhoefer", "Mora Matassi", "Lise-Marie Nassen", "Sara Van Bruyssel", "Alice Verlinden", "Douglas A. Parry"]
+date: 2024-05-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Mapping a pluralistic continuum of approaches to digital disconnection"
+  container-title: "Media, Culture & Society"
+  volume: 46
+  issue: 4
+  page: "851-862"
+  doi: 10.1177/01634437241228785
+  url: https://doi.org/10.1177/01634437241228785
+google-scholar: true
+---
+
+A Crosscurrent essay in *Media, Culture & Society*.
+
+## Overview
+
+Digital disconnection means voluntarily not using digital media, whether for a
+few minutes or for good. It is studied across many disciplines that start from
+different assumptions. We offer a continuum that makes those assumptions
+visible, so that researchers can see where their work sits and how it relates to
+the work of others.
+
+## The main arguments
+
+The continuum has one primary dimension and two that tend to move with it:
+
+- **What disconnection is.** It ranges from an individual behaviour that serves
+  goals such as productivity or well-being, to a socially meaningful act shaped
+  by power, inequality and technology.
+- **How we come to know about it.** From post-positivist approaches that test
+  theories to interpretivist approaches that examine experiences in context.
+- **How it is studied.** From quantitative methods such as experiments and
+  surveys to qualitative methods such as interviews and ethnography.
+
+The two ends are ideal types, and much research sits between them.
+
+## What it means
+
+The aim is not to push everyone towards the middle. Seeing the differences can
+help researchers read across traditions, ask better questions and work
+together, while keeping what each approach does well.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1177/01634437241228785)
+
+## Abstract
+
+The study of digital disconnection – the voluntary non-use of digital media – is
+a growing research domain characterized by increasingly pluralistic approaches.
+To map this diverse terrain, we offer an analytical heuristic: a continuum of
+approaches to digital disconnection. This tool proposes one primary dimension –
+viewing digital disconnection as individually functional to socially meaningful
+(ontology) – and two secondary, concomitant dimensions – holding post-positive
+to interpretivist perspectives on knowledge generation (epistemology) as well as
+applying quantitative to qualitative methods (methodology). We offer examples of
+scholarship along the continuum and advocate for the complementarity of
+different approaches. Although the continuum is not a universal framework, it
+provides a tool for scholars to review the domain and for digital disconnection
+researchers specifically to locate themselves on and build bridges across the
+continuum. We hope that this continuum supports and expands the pluralistic
+nature of digital disconnection scholarship into the future.
+
+## Citation
+
+Ross, M. Q., Gilbert, A., Klingelhoefer, J., Matassi, M., Nassen, L.-M., Van Bruyssel, S., Verlinden, A., & Parry, D. A. (2024). Mapping a pluralistic continuum of approaches to digital disconnection. *Media, Culture & Society, 46*(4), 851–862. <https://doi.org/10.1177/01634437241228785>

@@ -1,0 +1,80 @@
+---
+title: "How can researchers turn Android logs into measures of phone use?"
+description-meta: "A step-by-step guide to extracting glances, sessions and app episodes from raw Android event logs, with pseudo-code, sample data and R code."
+author: ["Douglas A. Parry", "Roland Toth"]
+date: 2025-10-31
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Extracting Meaningful Measures of Smartphone Usage from Android Event Log Data: A Methodological Primer"
+  container-title: "Computational Communication Research"
+  volume: 7
+  issue: 1
+  page: "1-32"
+  doi: 10.5117/CCR2025.1.8.PARR
+  url: https://doi.org/10.5117/CCR2025.1.8.PARR
+google-scholar: true
+---
+
+A methodological primer in *Computational Communication Research*.
+
+## Overview
+
+Android phones keep a detailed, time-stamped record of what happens on the
+device. It can show how people use their phones far more precisely than they can
+report themselves, but the raw log was not designed for research. We explain how
+to turn it into usable measures.
+
+## What the guide covers
+
+- **Three basic units of use.** A *glance* is the screen coming on without being
+  unlocked, a *session* runs from unlocking to locking, and an *app episode* is
+  an unbroken stretch in one app.
+- **The common traps.** Use can begin before unlocking, background processes can
+  look like activity, and app events can overlap.
+- **A nine-step procedure.** Each step is described in words, shown visually and
+  written as pseudo-code, with sample data and R code to try.
+- **Naming apps.** We explain how to match internal package names to app names
+  and categories.
+
+We have used the procedure across Android versions 10 to 14, covering 314 device
+models from 31 manufacturers.
+
+## Why it matters
+
+Studies often process log data in undocumented ways, which makes results hard to
+reproduce or compare. A shared, open procedure makes those decisions visible.
+
+## Limitations
+
+This applies to Android only; iPhones do not give access to equivalent logs. Logs
+show what the device did, not what content people saw, why they used it or what
+was going on around them. Future changes to Android may require the steps to be
+adapted, and logging studies raise real questions of privacy and of who agrees to
+take part.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.5117/CCR2025.1.8.PARR)
+- [Sample data, pseudo-code and R script](https://osf.io/5bekx/)
+
+## Abstract
+
+As smartphones become increasingly integral to daily life, their importance for
+understanding human behavior will only continue to grow. Recognizing the
+potential of objective data on smartphone usage and the challenges associated
+with raw Android event log data, this paper provides a foundational guide for
+extracting meaningful measures of smartphone usage from such data. We describe
+the characteristics of Android event log data, define key smartphone usage types
+(i.e., glances, sessions, and episodes), and briefly discuss common challenges in
+handling these data. The core of the paper presents a detailed practical
+procedure to extract relevant usage metrics (sessions, glances, app episodes)
+from raw Android event logs, described visually, verbally, and with pseudo-code
+(with sample data and code in R available in the supplementary materials). This
+guide aims to equip researchers with the knowledge and tools to effectively
+utilize Android event log data, advancing knowledge of smartphone use patterns
+and their effects.
+
+## Citation
+
+Parry, D. A., & Toth, R. (2025). Extracting meaningful measures of smartphone usage from Android event log data: A methodological primer. *Computational Communication Research, 7*(1), 1–32. <https://doi.org/10.5117/CCR2025.1.8.PARR>

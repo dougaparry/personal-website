@@ -1,0 +1,78 @@
+---
+title: "Could social media look more harmful than it is?"
+description-meta: "Simulations show how leaving out life adversity can make social media appear to harm youth mental health even when no such effect exists."
+author: ["Craig J. R. Sewall", "Douglas A. Parry"]
+date: 2024-10-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Social media and youth mental health: Simple narratives produce biased interpretations"
+  container-title: "Journal of Psychopathology and Clinical Science"
+  volume: 133
+  issue: 7
+  page: "507-514"
+  doi: 10.1037/abn0000950
+  url: https://doi.org/10.1037/abn0000950
+google-scholar: true
+---
+
+A brief report in the *Journal of Psychopathology and Clinical Science*.
+
+## Overview
+
+It is often claimed that social media are the main cause of a youth mental health
+crisis, largely on the basis of correlations. Young people's lives also include
+adversity, such as abuse, poverty, discrimination or trauma, that can affect both
+how they use social media and how they feel. We used simulated data to show what
+happens when this is ignored.
+
+## Key findings
+
+- **A false effect can appear.** In data built so that social media had no effect,
+  a model that left out adversity still showed a sizeable link between use and
+  mental health problems.
+- **Controlling for adversity was not enough.** Adding it only as a control, while
+  ignoring that it can change how social media affects someone, could still
+  suggest a harmful effect specific to girls.
+- **The problem was not limited to one setup.** Across many combinations of
+  assumptions, a misspecified model could produce biased results.
+
+## What it means
+
+Claims about harm need clearly stated causal models that account for other
+influences. Policies centred on bans risk drawing attention away from causes of
+distress that are better established. This is not an argument against regulating
+platforms.
+
+## Limitations
+
+These are simulations based on a deliberately simple model, so they show that
+bias is possible, not how large it is in real studies. Adversity is treated as a
+single factor, and many other influences are left out. The findings concern
+averages across people; some adolescents may well be substantially affected.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1037/abn0000950)
+- [Simulation and analysis code](https://github.com/cjsewall9/sm-gdp-multiverse)
+
+## Abstract
+
+Many academics and pundits contend that social media use is the primary cause of
+an international youth mental health crisis. However, these claims often rely on
+correlational evidence, ignoring the confounding effects of developmental,
+environmental, social, and psychological factors that influence mental health.
+This oversimplifies the complex etiology of mental health problems. We call for a
+more nuanced understanding of the role of social media in youth mental health
+that avoids oversimplification. Additionally, we urge researchers to move beyond
+vague, narrative-driven verbal theories and encode them into precise, testable
+causal models. Using simulation techniques and specification curve analyses, we
+show how misspecified models that ignore these confounding factors can lead to
+biased conclusions about social media’s adverse effects. This simplistic focus on
+social media use diverts attention from the broader factors contributing to youth
+mental health problems, hindering the development of effective interventions and
+support.
+
+## Citation
+
+Sewall, C. J. R., & Parry, D. A. (2024). Social media and youth mental health: Simple narratives produce biased interpretations. *Journal of Psychopathology and Clinical Science, 133*(7), 507–514. <https://doi.org/10.1037/abn0000950>

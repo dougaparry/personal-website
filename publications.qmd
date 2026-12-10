@@ -64,7 +64,9 @@ fmt_authors <- function(a) {
     fam <- trimws(sub(",.*$", "", p))
     giv <- trimws(sub("^[^,]*,", "", p))
     toks <- unlist(strsplit(giv, "[ .]+")); toks <- toks[nzchar(toks)]
-    inits <- if (length(toks)) paste0(toupper(substr(toks, 1, 1)), ".", collapse = " ") else ""
+    ## Hyphenated first names keep both initials (Lise-Marie -> L.-M.)
+    initial <- function(t) paste0(toupper(substr(strsplit(t, "-")[[1]], 1, 1)), ".", collapse = "-")
+    inits <- paste(vapply(toks, initial, character(1)), collapse = " ")
     nm <- esc(trimws(paste0(fam, ", ", inits)))
     if (grepl("Parry", fam, fixed = TRUE)) nm <- paste0("<strong>", nm, "</strong>")
     nm
@@ -98,16 +100,21 @@ fmt_venue <- function(r) {
   }
 }
 
-## Plain-language pages in research/ are matched to entries by DOI.
+## Plain-language pages in research/ are matched to entries by DOI, or by a
+## "bibkey:" line where a paper has no DOI.
 bare_doi <- function(x) tolower(sub("^.*?(10\\.[0-9]{4,}/)", "\\1", trimws(x), perl = TRUE))
 summaries <- unlist(lapply(list.files("research", "\\.qmd$", full.names = TRUE), function(f) {
-  d <- grep("^  doi:", readLines(f, warn = FALSE, encoding = "UTF-8"), value = TRUE)
-  if (length(d)) setNames(sub("qmd$", "html", f), bare_doi(sub("^  doi:", "", d[1])))
+  x <- readLines(f, warn = FALSE, encoding = "UTF-8")
+  d <- grep("^  doi:", x, value = TRUE)
+  k <- grep("^bibkey:", x, value = TRUE)
+  id <- if (length(d)) bare_doi(sub("^  doi:", "", d[1]))
+        else if (length(k)) trimws(sub("^bibkey:", "", k[1]))
+  if (length(id)) setNames(sub("qmd$", "html", f), id)
 }))
 
 fmt_links <- function(r) {
   L <- character(0)
-  page <- if (!is.null(r$doi)) unname(summaries[bare_doi(r$doi)]) else NA
+  page <- unname(summaries[if (!is.null(r$doi)) bare_doi(r$doi) else r$key])
   if (length(page) && !is.na(page))
     L <- c(L, sprintf('<a href="%s">Summary</a>', page))
   pdf <- file.path("files/papers", paste0(r$key, ".pdf"))

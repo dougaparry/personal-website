@@ -1,0 +1,103 @@
+---
+title: "Is social media use linked to anxiety and depression in adolescents?"
+description-meta: "A meta-analysis of 143 studies found a small positive correlation, similar in clinical and community samples, and very little research on clinical groups."
+author: ["Luisa Fassi", "Kirsten Thomas", "Douglas A. Parry", "Amelia Leyland-Craggs", "Tamsin J. Ford", "Amy Orben"]
+date: 2024-08-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Social Media Use and Internalizing Symptoms in Clinical and Community Adolescent Samples: A Systematic Review and Meta-Analysis"
+  container-title: "JAMA Pediatrics"
+  volume: 178
+  issue: 8
+  page: "814-822"
+  doi: 10.1001/jamapediatrics.2024.2078
+  url: https://doi.org/10.1001/jamapediatrics.2024.2078
+google-scholar: true
+---
+
+A preregistered systematic review and meta-analysis in *JAMA Pediatrics*.
+
+## Overview
+
+Worry about social media often centres on young people with mental health
+conditions, but most research studies the general population. We asked how much
+research involves clinical groups, and whether the link between social media use
+and anxiety or depression differs for them. The review covered 143 studies of
+nearly 1.1 million people aged 10 to 24.
+
+## Key findings
+
+- **Clinical groups are rarely studied.** Only 11% of the results came from
+  clinical samples.
+- **A small positive correlation.** In clinical samples, more anxiety and
+  depression went with more time on social media (*r* = .08) and with other kinds
+  of engagement (*r* = .12).
+- **Similar in community samples.** The corresponding correlations were .12 and
+  .14, and sample type did not significantly change the result.
+- **Mostly self-reports.** Only 8% of results used logged measures of use.
+
+## What it means
+
+We should be careful about applying findings from the general population to young
+people with mental health conditions. Research that studies them directly is
+needed to guide clinicians and policy.
+
+## Limitations
+
+These are correlations, so they cannot show whether social media use leads to
+symptoms or the reverse. The clinical evidence rests on a handful of studies,
+results varied considerably, and only English-language work was included.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1001/jamapediatrics.2024.2078)
+
+## Abstract
+
+**Importance** In response to widespread concerns about social media’s influence
+on adolescent mental health, most research has studied adolescents from the
+general population, overlooking clinical groups.
+
+**Objective** To synthesize, quantify, and compare evidence on the association
+between social media use and internalizing symptoms in adolescent clinical and
+community samples.
+
+**Data Sources** Peer-reviewed publications from MEDLINE, Web of Science,
+PsycInfo, and Scopus (initially reviewed in May 2022 and updated in October 2023)
+and preprints from Europe PubMed Central (February 2023) published in English
+between 2007 and 2023.
+
+**Study Selection** Two blinded reviewers initially identified 14 211
+cross-sectional and longitudinal studies quantifying the association between
+social media use and internalizing symptoms, excluding experimental studies and
+randomized clinical trials.
+
+**Data Extraction and Synthesis** PRISMA and MOOSE guidelines were followed,
+pooling data using a random-effects model and robust variance estimation. The
+quality of evidence was assessed using the Quality of Survey Studies in
+Psychology Checklist.
+
+**Main Outcomes and Measures** Articles were included if they reported at least 1
+quantitative measure of social media use (time spent, active vs passive use,
+activity, content, user perception, and other) and internalizing symptoms
+(anxiety, depression, or both).
+
+**Results** The 143 studies reviewed included 1 094 890 adolescents and 886
+effect sizes, 11% of which examined clinical samples. In these samples, a
+positive and significant meta-correlation was found between social media use and
+internalizing symptoms, both for time spent (n = 2893; r, 0.08; 95% CI, 0.01 to
+0.15; P = .03; I², 57.83) and user engagement (n = 859; r, 0.12; 95% CI, 0.09 to
+0.15; P = .002; I², 82.67). These associations mirrored those in community
+samples.
+
+**Conclusions and Relevance** The findings in this study highlight a lack of
+research on clinical populations, a critical gap considering public concerns
+about the increase in adolescent mental health symptoms at clinical levels. This
+paucity of evidence not only restricts the generalizability of existing research
+but also hinders our ability to evaluate and compare the link between social
+media use and mental health in clinical vs nonclinical populations.
+
+## Citation
+
+Fassi, L., Thomas, K., Parry, D. A., Leyland-Craggs, A., Ford, T. J., & Orben, A. (2024). Social media use and internalizing symptoms in clinical and community adolescent samples: A systematic review and meta-analysis. *JAMA Pediatrics, 178*(8), 814–822. <https://doi.org/10.1001/jamapediatrics.2024.2078>

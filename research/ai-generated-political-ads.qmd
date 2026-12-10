@@ -1,0 +1,78 @@
+---
+title: "Can AI-generated spokespeople sway voters?"
+description-meta: "A survey experiment in South Africa tested whether deepfake spokespeople of different ethnicities change support for a political movement."
+author: ["Morgan Wack", "Douglas A. Parry"]
+bibkey: wack_synthetic_2025
+date: 2025-11-18
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Synthetic Diversity: Examining the Effects of Ethnic Targeting Using AI-Generated Political Ads"
+  container-title: "International Journal of Communication"
+  volume: 19
+  page: "3736-3760"
+  url: https://ijoc.org/index.php/ijoc/article/view/24771
+google-scholar: true
+---
+
+A preregistered survey experiment, published in 2025 in the *International Journal of Communication*.
+
+## Overview
+
+AI tools make it cheap to create spokespeople who appear to belong to any group.
+We copied a real tactic from South Africa's Cape Independence movement: videos in
+which AI-generated presenters of different ethnicities deliver the same message.
+The analysis included 875 people in the Western Cape.
+
+## Key findings
+
+- **Effects were small.** Across the whole sample, seeing a presenter of one's
+  own ethnicity did not significantly change support.
+- **One targeted effect.** Black participants who saw a Black presenter estimated
+  that more people in the province supported independence. Their own warmth
+  towards the movement moved in the same direction, but not significantly.
+- **Labels showed no clear effect.** A note saying the video was made with AI did
+  not significantly reduce its influence.
+- **AI skills helped with detection.** They predicted suspecting AI more strongly
+  than general digital skills did. This link was weaker when the presenter shared
+  the viewer's ethnicity, an exploratory finding.
+
+## What it means
+
+Synthetic spokespeople may shape ideas about how popular a cause is, particularly
+among the people being targeted. A label alone is unlikely to be enough, and
+skills specific to AI may matter more than general digital skills.
+
+## Limitations
+
+Several results were not significant, and the study could not reliably detect very
+small effects. The sample came from an online panel and does not represent South
+Africa. Support was measured immediately after one video, and the AI skills
+measure was not designed specifically for generative AI.
+
+## Read the paper
+
+- [Published article (open access)](https://ijoc.org/index.php/ijoc/article/view/24771)
+- [Preregistration](https://aspredicted.org/3XP_48X)
+- [Materials and analysis scripts](https://osf.io/dy3ph/)
+
+## Abstract
+
+Can deceptive use of generative artificial intelligence (AI) in advertisements
+influence support for political parties? Drawing on a survey experiment based on
+the tactics of a secessionist movement in South Africa, this study assesses
+whether targeting out-group ethnicities with diverse deepfake avatars can alter
+voter support. We iterate from existing work by varying the ethnicity of the
+presenter to assess whether AI-assisted alterations to author ethnicities can
+mobilize support for minority parties. The results indicate that coethnic
+speakers are more effective at mobilizing both personal and perceptions of
+societal support, even when content includes AI labels. Additional analyses
+indicate that AI literacy scores better predict respondents’ abilities to
+identify synthetic content than digital literacy and that coethnic avatars reduce
+skepticism toward AI-assisted messaging campaigns. The results of the study have
+implications for researchers and policy makers interested in understanding how
+synthetic media may be used for deceptive purposes in political campaigns.
+
+## Citation
+
+Wack, M., & Parry, D. A. (2025). Synthetic diversity: Examining the effects of ethnic targeting using AI-generated political ads. *International Journal of Communication, 19*, 3736–3760. <https://ijoc.org/index.php/ijoc/article/view/24771>

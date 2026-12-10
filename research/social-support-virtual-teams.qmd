@@ -1,0 +1,72 @@
+---
+title: "How do remote teams support each other in public channels?"
+description-meta: "Message logs from a large open-source project show four ways that virtual teams give each other visible support, and what others can learn by watching."
+author: ["Michael S. Henry", "Douglas A. Parry", "Daniel B. Le Roux"]
+date: 2025-01-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "We're in this together: Visible social support actions in virtual teams using enterprise social media"
+  container-title: "International Journal of Business Communication"
+  volume: 62
+  issue: 1
+  page: "161-186"
+  doi: 10.1177/23294884241251815
+  url: https://doi.org/10.1177/23294884241251815
+google-scholar: true
+---
+
+A qualitative case study in the *International Journal of Business
+Communication*.
+
+## Overview
+
+When colleagues help each other in a shared channel, other people can see it. We
+studied how this plays out in the WordPress open-source project, using public
+Slack messages from three software release channels and two team channels. We
+drew on about 10,000 messages and analysed them for different kinds of social
+support.
+
+## Key findings
+
+We describe four patterns, each with a metaphor:
+
+- **A notice board.** Members broadcast information and updates, building a
+  searchable record over time.
+- **A community of practice.** Members share knowledge and teach each other,
+  where observers can learn as well.
+- **A team huddle.** Members offer encouragement, empathy and humour, often with
+  emoji reactions.
+- **A job board.** Members ask for practical help and volunteer to give it.
+
+## What it means
+
+Visible support can show people who knows what, what help is available and what
+is normal to ask for. We suggest that teams encourage it, with leaders setting
+the example. Public channels also create a lot of messages, so clear norms
+matter and nobody should be expected to watch everything.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1177/23294884241251815)
+- [Supplementary materials](https://osf.io/pmaz5/?view_only=bfd9531fc3624986a813bf817c7b67e3)
+
+## Abstract
+
+Enterprise social networks (ESNs) are a communication standard within virtual
+teams. Among other affordances, ESNs enable colleagues to provide each other with
+social support. In this paper, we analyzed the message logs of virtual teams in a
+large open-source software project to determine how virtual teams use ESNs to
+provide particular forms of social support to each other and, secondly, to
+determine how the visibility of these interaction patterns influences team
+functioning. Our findings reveal distinct ESN use patterns in relation to four
+types of social support, each described using a metaphor: a dynamic notice board
+for information sharing, a community of practice for teaching and knowledge
+sharing, a team huddle for emotional support, and a job board for instrumental
+support. The findings provide structure to the diverse set of social support
+actions in this context and identify the higher-order functions that the
+visibility of social support produces.
+
+## Citation
+
+Henry, M. S., Parry, D. A., & Le Roux, D. B. (2025). We're in this together: Visible social support actions in virtual teams using enterprise social media. *International Journal of Business Communication, 62*(1), 161–186. <https://doi.org/10.1177/23294884241251815>

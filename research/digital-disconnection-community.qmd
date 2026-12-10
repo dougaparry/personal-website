@@ -1,0 +1,78 @@
+---
+title: "How do people try to disconnect from digital media?"
+description-meta: "An analysis of an online community with over 26,000 active members shows why people want to disconnect, what they try and what makes it hard."
+author: ["Douglas A. Parry", "Calvin Kuit", "Ané Murray", "Albert van der Westhuizen"]
+date: 2026-08-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Connect to disconnect: What an online community for digital disconnection can tell us about digital well-being"
+  container-title: "New Media & Society"
+  volume: 28
+  issue: 8
+  page: "4303-4323"
+  doi: 10.1177/14614448251362436
+  url: https://doi.org/10.1177/14614448251362436
+google-scholar: true
+---
+
+A mixed-methods study in *New Media & Society*.
+
+## Overview
+
+r/NoSurf is a Reddit community where people discuss, online, how to spend less
+time online. We analysed three years of posts and comments (2019 to 2021) from
+more than 26,000 contributors, combining computational topic modelling with
+close reading.
+
+## Key findings
+
+- **Technology was both refuge and problem.** Many used the internet to escape
+  difficult feelings, while saying it often made them feel worse.
+- **Motives went beyond screen time.** Members described toxic online spaces,
+  worries about their attention, shallow online friendships and wider concerns
+  about technology companies.
+- **Strategies were varied and deliberate.** They included new hobbies and
+  routines, app and website blockers, and switching to basic "dumbphones".
+- **Leaving completely was rarely seen as realistic.** Most aimed for more
+  intentional use. Fear of losing contact with friends and family made quitting
+  hard.
+
+## What it means
+
+Disconnecting can be understood as a skill people practise and share, rather than
+simply switching off. Members largely treated it as a matter of personal
+discipline, which can draw attention away from the responsibilities of platforms
+and policymakers.
+
+## Limitations
+
+Members are anonymous, so we do not know who they are, and those who post may not
+represent those who only read. This is one English-language community, and we did
+not speak to members directly.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1177/14614448251362436)
+- [Analysis scripts](https://osf.io/n3y69/)
+
+## Abstract
+
+Digital media profoundly shape modern life, offering benefits while also
+prompting concerns that lead many to seek disconnection. This study investigates
+r/NoSurf, a large online community paradoxically dedicated to digital
+disconnection. Through computational and qualitative analysis of discussions from
+over 26,000 active members, we study users’ complex and often ambivalent
+relationships with technology and their pursuit of digital well-being. The
+findings show that people see digital technology as both an escape and a source
+of distress. Motivated by desires to mitigate perceived negative impacts like
+distraction and diminished well-being, and faced with the difficulty of full
+withdrawal, members actively develop and share a sophisticated repertoire of
+strategies to manage their digital technology use. This research characterizes
+digital disconnection not as mere avoidance, but as a dynamic, skillful, and
+individually negotiated practice, or literacy, aimed at fostering well-being and
+intentionality in the face of pervasive connectivity.
+
+## Citation
+
+Parry, D. A., Kuit, C., Murray, A., & van der Westhuizen, A. (2026). Connect to disconnect: What an online community for digital disconnection can tell us about digital well-being. *New Media & Society, 28*(8), 4303–4323. <https://doi.org/10.1177/14614448251362436>

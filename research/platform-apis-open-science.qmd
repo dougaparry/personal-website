@@ -1,0 +1,69 @@
+---
+title: "Can research on social media data be reproduced?"
+description-meta: "Platforms control the routes to their data and the terms of use. We explain how this makes social media research hard to reproduce or replicate."
+author: ["Brittany I. Davidson", "Darja Wischerath", "Daniel Racek", "Douglas A. Parry", "Emily Godwin", "Joanne Hinds", "Dirk van der Linden", "Jonathan F. Roscoe", "Laura Ayravainen", "Alicia G. Cork"]
+date: 2023-12-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Platform-controlled social media APIs threaten open science"
+  container-title: "Nature Human Behaviour"
+  volume: 7
+  issue: 12
+  page: "2054-2057"
+  doi: 10.1038/s41562-023-01750-2
+  url: https://doi.org/10.1038/s41562-023-01750-2
+google-scholar: true
+---
+
+A Comment in *Nature Human Behaviour*.
+
+## Overview
+
+Researchers often collect social media data through application programming
+interfaces (APIs) that the platforms provide. The platforms decide what can be
+collected, stored and shared. Drawing on our own experience, we describe how this
+gets in the way of checking and repeating research.
+
+## The main arguments
+
+- **The ground keeps shifting.** Users delete posts and accounts, and platforms
+  change their APIs and terms, often with little notice or documentation.
+  Collecting the same data again may not give the same results.
+- **Raw data often cannot be shared.** Terms may allow researchers to pass on
+  only post or user IDs, or nothing, so others cannot rerun the original
+  analysis.
+- **Terms can demand continual changes.** Some require data to be refreshed and
+  deleted content removed at short intervals, which can make results unstable.
+- **Access can be withdrawn.** Several platforms have removed their APIs,
+  limited what they provide or put them behind high fees.
+
+## What it means
+
+Even researchers who share their code and follow open science practices may be
+unable to produce work that others can verify. That matters because findings
+from these data inform debates about politics, mental health and misinformation.
+Regulation that compels data access may help, but would not remove every
+problem.
+
+## Limitations
+
+The Comment rests on our experience and uses a handful of platforms as examples.
+The terms discussed were those in place in August 2023 and may have changed.
+Nothing in it is legal advice.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1038/s41562-023-01750-2)
+
+## Standfirst
+
+Social media data enable insights into human behaviour. Researchers can access
+these data via platform-provided application programming interfaces (APIs), but
+these come with restrictive usage terms that mean studies cannot be reproduced or
+replicated. Platform-owned APIs hinder access, transparency and scientific
+knowledge.
+
+## Citation
+
+Davidson, B. I., Wischerath, D., Racek, D., Parry, D. A., Godwin, E., Hinds, J., van der Linden, D., Roscoe, J. F., Ayravainen, L., & Cork, A. G. (2023). Platform-controlled social media APIs threaten open science. *Nature Human Behaviour, 7*(12), 2054–2057. <https://doi.org/10.1038/s41562-023-01750-2>

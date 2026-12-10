@@ -1,0 +1,79 @@
+---
+title: "Does the mere presence of a smartphone impair cognition?"
+description-meta: "A meta-analysis found a small effect of a nearby smartphone on working memory, no significant effect on other functions, and mostly underpowered studies."
+author: ["Douglas A. Parry"]
+date: 2024-09-02
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Does the Mere Presence of a Smartphone Impact Cognitive Performance? A Meta-Analysis of the “Brain Drain Effect”"
+  container-title: "Media Psychology"
+  volume: 27
+  issue: 5
+  page: "737-762"
+  doi: 10.1080/15213269.2023.2286647
+  url: https://doi.org/10.1080/15213269.2023.2286647
+google-scholar: true
+---
+
+A preregistered systematic review and meta-analysis in *Media Psychology*.
+
+## Overview
+
+The "brain drain" hypothesis holds that simply having your smartphone nearby uses
+up mental resources, even if you never touch it. I brought together experiments
+testing this: 56 effects from 27 studies, with 7,093 participants.
+
+## Key findings
+
+- **A small effect on working memory.** Performance was slightly worse with a
+  phone present (*d* = −0.20), much less than early studies suggested.
+- **No significant effects elsewhere.** This applied to sustained attention,
+  inhibitory control, cognitive flexibility and fluid intelligence. For several of
+  these there is too little evidence to say there is no effect.
+- **Most studies were too small.** Statistical power for the observed effects was
+  only about 5% to 20%.
+- **Methods varied widely.** Studies differed in where phones were placed, whose
+  they were and whether they were switched on.
+
+## What it means
+
+The evidence does not support strong claims that a nearby phone broadly impairs
+thinking. It also cannot rule the idea out. Larger, preregistered studies with
+consistent methods are needed.
+
+## Limitations
+
+A review can only be as good as the studies in it. Some functions had very few
+effects, there were signs that small studies behaved differently for sustained
+attention, and only one result per task was analysed.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1080/15213269.2023.2286647)
+- [Preprint (open access)](https://psyarxiv.com/tnyda)
+- [Preregistration](https://osf.io/c4369/) and [data and materials](https://osf.io/mbp5g/)
+
+## Abstract
+
+A growing body of research investigates the general possibility that the mere
+presence of a smartphone might negatively impact cognitive performance, with some
+researchers posing the “brain drain” hypothesis which posits that smartphone
+presence will impair working memory capacity and fluid intelligence, but not
+sustained attention and response inhibition. To assess the strength of evidence
+for the claim that the mere presence of a smartphone can negatively impact
+cognitive performance, this study reports a systematic review and six
+meta-analyses (k = 56, n = 7093). Across cognitive functions, only a single
+statistically significant pooled effect was found. Working memory capacity was
+negatively impacted by the mere presence of a smartphone, while results for the
+remaining cognitive functions produced null summary effects. The analysis also
+finds that there is substantial methodological heterogeneity and generally poor
+statistical power in the domain. Overall, while the current meta-analysis
+provides limited support for a negative albeit smaller than theorized brain drain
+effect due to the mere presence of a smartphone, given methodological concerns,
+the extent to which the current body of literature can support or refute the
+hypothesis is limited.
+
+## Citation
+
+Parry, D. A. (2024). Does the mere presence of a smartphone impact cognitive performance? A meta-analysis of the “brain drain effect”. *Media Psychology, 27*(5), 737–762. <https://doi.org/10.1080/15213269.2023.2286647>

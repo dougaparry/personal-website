@@ -60,6 +60,14 @@ for (p in pages) {
   write_utf8(x, f)
 }
 
+# A year-only "issued" date comes out of Quarto as 1 January; keep just the year.
+for (p in research) {
+  f <- file.path(out, p)
+  x <- read_utf8(f)
+  x <- sub('(name="citation_[a-z_]*date" content="[0-9]{4})-01-01"', '\\1"', x, useBytes = TRUE)
+  write_utf8(x, f)
+}
+
 sitemap <- file.path(out, "sitemap.xml")
 if (file.exists(sitemap)) {
   x <- read_utf8(sitemap)
