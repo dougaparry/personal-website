@@ -1,0 +1,60 @@
+---
+title: "What does open science mean for political communication research?"
+description-meta: "The main open science practices, the challenges of adopting them and what they look like in political communication research."
+author: ["Tobias Dienlin", "Sanne Kruikemeier", "Douglas A. Parry"]
+date: 2025-12-28
+date-format: "MMMM YYYY"
+citation:
+  type: chapter
+  title: "Open science"
+  container-title: "Elgar encyclopedia of political communication"
+  editor:
+    - "Alessandro Nai"
+    - "Max Grömping"
+    - "Dominique Wirz"
+  publisher: "Edward Elgar Publishing"
+  page: "127-130"
+  doi: 10.4337/9781035301447.vol3.00035
+  url: https://doi.org/10.4337/9781035301447.vol3.00035
+google-scholar: true
+---
+
+An entry in the *Elgar Encyclopedia of Political Communication*.
+
+## Overview
+
+Research on politics and communication bears on public opinion, policy and
+democracy, so it needs to be credible. Failures to replicate findings across the
+social sciences have led to calls for more openness. This entry sets out what
+that involves and where the difficulties lie.
+
+## The main arguments
+
+- **Share the work, not only the results.** Materials, code and data let others
+  check findings and build on them.
+- **Commit to a plan in advance.** Preregistration, and registered reports that
+  are reviewed before data are collected, guard against shaping hypotheses or
+  analyses around the results. Exploration is still allowed if labelled as such.
+- **Make findings free to read,** for example by sharing preprints or accepted
+  manuscripts when publishing fees are out of reach.
+- **Take the obstacles seriously.** These include protecting participants'
+  privacy, unequal funding, extra time, questions about fit with qualitative
+  research and openness adopted only for show.
+- **Adapt to the field.** Elections can be called at short notice, and platform
+  data are often sensitive or restricted. Preregistering only core hypotheses,
+  or sharing synthetic data, can help.
+
+## What it means
+
+Political communication has adopted these practices relatively slowly. Wider
+adoption needs journals that offer options such as registered reports, and
+hiring and awards that give credit for open work.
+
+## Read the paper
+
+- [Published entry](https://doi.org/10.4337/9781035301447.vol3.00035)
+- [Preprint](https://doi.org/10.31235/osf.io/c52th)
+
+## Citation
+
+Dienlin, T., Kruikemeier, S., & Parry, D. A. (2025). Open science. In A. Nai, M. Grömping, & D. Wirz (Eds.), *Elgar encyclopedia of political communication* (pp. 127–130). Edward Elgar Publishing. <https://doi.org/10.4337/9781035301447.vol3.00035>

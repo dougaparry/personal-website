@@ -1,0 +1,78 @@
+---
+title: "Does digital media use harm young people's attention?"
+description-meta: "An overview of what research shows about the immediate and longer-term effects of digital media on the attention of children and adolescents."
+author: ["Susanne E. Baumgartner", "Douglas A. Parry", "Ine Beyens", "Wisnu Wiradhany", "Melina Uncapher", "Anthony D. Wagner", "Daphné Bavelier"]
+date: 2025-01-01
+date-format: "YYYY"
+citation:
+  type: chapter
+  title: "The short- and long-term effects of digital media use on attention"
+  container-title: "Handbook of children and screens"
+  editor:
+    - "Dimitri A. Christakis"
+    - "Lauren Hale"
+  publisher: "Springer"
+  page: "31-37"
+  doi: 10.1007/978-3-031-69362-5_5
+  url: https://doi.org/10.1007/978-3-031-69362-5_5
+google-scholar: true
+---
+
+An open access chapter in the *Handbook of Children and Screens*.
+
+## Overview
+
+Many people worry that phones and social media are wearing down young people's
+ability to concentrate. That worry contains two questions: what happens in the
+moment, while someone is studying, and what happens over months and years of
+frequent distraction. This chapter takes each in turn.
+
+## Key findings
+
+- **In the moment, distraction usually has a cost.** Using media during class or
+  homework can lower performance, or make a task take longer.
+- **Some distractions matter more than others.** Costs are likely to be larger
+  when the media seem more important than the task, when both draw on the same
+  sense, and when a notification forces an interruption.
+- **Longer-term links are weak.** Young people who media multitask more tend to
+  report more attention problems and show somewhat poorer cognitive control, but
+  the associations are small and vary between samples.
+- **Lasting harm has not been shown.** There is only limited evidence that
+  digital media increase attention problems over time, and no compelling
+  evidence that social media use or media multitasking substantially affect
+  adolescents' school performance.
+
+## What it means
+
+Caution is still warranted. We suggest that technology companies limit features
+that prompt unplanned use, that policy rests on evidence, and that parents and
+teachers explain the cost of switching between tasks, make some times and places
+free of devices and allow that a break can sometimes help.
+
+## Read the paper
+
+- [Published chapter (open access)](https://doi.org/10.1007/978-3-031-69362-5_5)
+
+## Abstract
+
+Due to the ubiquitous nature of digital media in youths’ lives, concerns have
+been raised that digital media might negatively affect attention. For children
+and adolescents, these concerns revolve around two questions. First, what are
+the momentary, short-term effects of digital media on attention and processing
+(e.g., while studying or doing homework)? Second, what are the sustained,
+long-term effects of frequent media distractions and media multitasking on
+youths’ ability to focus and sustain attention? This chapter provides an
+overview of the current state of the literature on these two issues and
+highlights the most important research gaps and directions for future research.
+In sum, current studies point toward attentional performance decrements when
+using digital media. These decrements might be particularly strong when one
+perceives digital media to be more important than the primary task, when the
+digital distraction draws on the same sensory modalities than the primary task,
+and when one is forcefully interrupted by media (i.e., incoming messages).
+Whether these momentary distractions, or continuous media multitasking more
+generally, have sustained negative effects on attentional abilities remains
+largely unknown.
+
+## Citation
+
+Baumgartner, S. E., Parry, D. A., Beyens, I., Wiradhany, W., Uncapher, M., Wagner, A. D., & Bavelier, D. (2025). The short- and long-term effects of digital media use on attention. In D. A. Christakis & L. Hale (Eds.), *Handbook of children and screens* (pp. 31–37). Springer. <https://doi.org/10.1007/978-3-031-69362-5_5>
