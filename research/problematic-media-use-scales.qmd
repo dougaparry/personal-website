@@ -1,0 +1,76 @@
+---
+title: "What do technology addiction scales actually measure?"
+description-meta: "We sorted 971 items from 50 scales of problematic media use. Compulsive use and negative outcomes made up more than half of them."
+author: ["Adrian Abendroth", "Douglas A. Parry", "Daniel B. Le Roux", "Jana Gundlach"]
+date: 2020-04-01
+date-format: "MMMM YYYY"
+citation:
+  type: chapter
+  title: "An analysis of problematic media use and technology use addiction scales: What are they actually assessing?"
+  container-title: "Responsible design, implementation and use of information and communication technology"
+  editor: ["Marié Hattingh", "Machdel Matthee", "Hanlie Smuts", "Ilias Pappas", "Yogesh K. Dwivedi", "Matti Mäntymäki"]
+  publisher: "Springer"
+  page: "211-222"
+  doi: 10.1007/978-3-030-45002-1_18
+  url: https://doi.org/10.1007/978-3-030-45002-1_18
+google-scholar: true
+---
+
+A systematic review in *Responsible Design, Implementation and Use of
+Information and Communication Technology*.
+
+## Overview
+
+There are very many questionnaires claiming to measure problematic or addictive
+use of technology. We collected 50 of them, covering the internet, smartphones,
+video games and social network sites, and coded each of their 971 items by what
+it asks about.
+
+## Key findings
+
+- **Two themes dominate.** Compulsive use and negative outcomes together made up
+  more than half of all items, followed by withdrawal symptoms.
+- **Scales cover less than the theory.** The typical scale touched on five
+  dimensions, fewer than proposed diagnostic criteria include.
+- **Technologies look alike.** The mix of dimensions did not differ clearly
+  between types of technology.
+- **Different items, similar content.** Many scales overlap heavily.
+
+## What it means
+
+We question the need for so many scales. Researchers should look at what the
+items of a scale ask before choosing it, and the field would gain more from
+clearer concepts and better validation than from new measures.
+
+## Read the paper
+
+- [Published chapter](https://doi.org/10.1007/978-3-030-45002-1_18)
+- [Supplementary materials](https://osf.io/84mve/?view_only=1ddad05f3fe84ebe8d3920be8a4467d6)
+
+## Abstract
+
+Increasingly, research attention is being afforded to various forms of
+problematic media use. Despite ongoing conceptual, theoretical, and empirical
+debates, a large number of retrospective self-report scales have been produced to
+ostensibly measure various classes of such behaviour. These scales are typically
+based on a variety of theoretical and diagnostic frameworks. Given current
+conceptual ambiguities, building on previous studies, we evaluated the
+dimensional structure of 50 scales targeting the assessment of supposedly
+problematic behaviours in relation to four technologies: Internet, smartphones,
+video games, and social network sites. We find that two dimensions (‘compulsive
+use’ and ‘negative outcomes’) account for over 50% of all scale-items analysed.
+With a median of five dimensions, on average, scales have considered fewer
+dimensions than various proposed diagnostic criteria and models. No
+relationships were found between the number of items in a scale and the number of
+dimensions, or the technology category and the dimensional structure. The
+findings indicate, firstly, that a majority of scales place an inordinate
+emphasis on some dimensions over others and, secondly, that despite differences
+in the items presented, at a dimensional level, there exists a high degree of
+similarity between scales. These findings highlight shortcomings in existing
+scales and underscore the need to develop more sophisticated conceptions and
+empirical tools to understand possible problematic interactions with various
+digital technologies.
+
+## Citation
+
+Abendroth, A., Parry, D. A., Le Roux, D. B., & Gundlach, J. (2020). An analysis of problematic media use and technology use addiction scales: What are they actually assessing? In M. Hattingh, M. Matthee, H. Smuts, I. Pappas, Y. K. Dwivedi, & M. Mäntymäki (Eds.), *Responsible design, implementation and use of information and communication technology* (pp. 211–222). Springer. <https://doi.org/10.1007/978-3-030-45002-1_18>

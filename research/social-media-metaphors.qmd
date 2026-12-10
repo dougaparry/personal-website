@@ -1,0 +1,73 @@
+---
+title: "Is social media a town square or a masquerade ball?"
+description-meta: "Four metaphors for thinking critically about social media: the town square, the beauty pageant, the parliament and the masquerade ball."
+author: ["Daniel B. Le Roux", "Douglas A. Parry"]
+date: 2020-04-01
+date-format: "MMMM YYYY"
+citation:
+  type: chapter
+  title: "The town square in your pocket: Exploring four metaphors of social media"
+  container-title: "Responsible design, implementation and use of information and communication technology"
+  editor: ["Marié Hattingh", "Machdel Matthee", "Hanlie Smuts", "Ilias Pappas", "Yogesh K. Dwivedi", "Matti Mäntymäki"]
+  publisher: "Springer"
+  page: "187-198"
+  doi: 10.1007/978-3-030-45002-1_16
+  url: https://doi.org/10.1007/978-3-030-45002-1_16
+google-scholar: true
+---
+
+A conceptual chapter in *Responsible Design, Implementation and Use of
+Information and Communication Technology*.
+
+## Overview
+
+Social media are so much a part of daily life that it is easy to stop noticing
+how they shape it. Metaphors can help us step back. We chose four from ones we
+had found useful when teaching and talking about social media, and considered
+where each fits and where it breaks down.
+
+## The main arguments
+
+- **A town square.** A central place where things happen, which raises the fear
+  of missing out and questions about how online and offline life mesh. We now
+  carry it in our pockets.
+- **A beauty pageant.** Users present themselves and also judge others, inviting
+  comparison with them and judgement of themselves.
+- **A parliament.** People deliberate in groups, where influence is unequal and
+  like-minded communities can form.
+- **A masquerade ball.** Masks allow people to hide parts of who they are, which
+  can free them to disclose more or to behave worse.
+
+## What it means
+
+These metaphors can help students, parents, therapists and others discuss what
+platforms do and how people behave on them.
+
+## Read the paper
+
+- [Published chapter](https://doi.org/10.1007/978-3-030-45002-1_16)
+
+## Abstract
+
+In this paper we explore the use of four metaphors as a means to illuminate
+particular dimensions of social media logic—the norms, strategies, and economics
+underpinning its dynamics. Our objective is to utilise metaphor to instigate
+critical reflection about the nature of social media use behaviour and the role
+of habitual social media use in our experiences of reality. The first metaphor,
+social media as a town square, draws attention to the centrality of social media
+platforms in their users’ lives, fear of missing out, augmented reality and
+digital dualism. Through the second metaphor, social media as a beauty pageant,
+we explore self-presentation or image crafting, social comparison and
+self-evaluation. The third metaphor, social media as a parliament, emphasises
+the role of social media platforms as spaces for online deliberation and we
+consider social media capital, homophily and polarisation as themes. Finally, we
+explore anonymity, deindividuation and deceptive self-presentation through our
+fourth metaphor, social media as a masquerade ball. We argue that social media
+scholars can use these and other metaphors to enhance communication of their
+research findings. Additionally, we believe that social media metaphors can be
+powerful pedagogical and communication tools, particularly when working with
+students for whom high levels of social media use is the norm.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2020). The town square in your pocket: Exploring four metaphors of social media. In M. Hattingh, M. Matthee, H. Smuts, I. Pappas, Y. K. Dwivedi, & M. Mäntymäki (Eds.), *Responsible design, implementation and use of information and communication technology* (pp. 187–198). Springer. <https://doi.org/10.1007/978-3-030-45002-1_16>

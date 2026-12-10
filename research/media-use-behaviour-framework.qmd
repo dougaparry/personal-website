@@ -1,0 +1,71 @@
+---
+title: "Why do people use media the way they do?"
+description-meta: "A conceptual framework linking users, situations, devices, behaviour and outcomes, to help explain why particular kinds of media use happen."
+author: ["Douglas A. Parry", "Daniel B. Le Roux"]
+date: 2020-04-01
+date-format: "MMMM YYYY"
+citation:
+  type: chapter
+  title: "Introducing the media use behaviour conceptual framework"
+  container-title: "Responsible design, implementation and use of information and communication technology"
+  editor: ["Marié Hattingh", "Machdel Matthee", "Hanlie Smuts", "Ilias Pappas", "Yogesh K. Dwivedi", "Matti Mäntymäki"]
+  publisher: "Springer"
+  page: "175-186"
+  doi: 10.1007/978-3-030-45002-1_15
+  url: https://doi.org/10.1007/978-3-030-45002-1_15
+google-scholar: true
+---
+
+A conceptual chapter in *Responsible Design, Implementation and Use of
+Information and Communication Technology*.
+
+## Overview
+
+Studies of media and well-being often reach inconsistent results. One reason may
+be that media use, and what gives rise to it, is conceived too simply. We propose
+a framework for describing the factors behind a particular instance of media use,
+built around the idea of affordances: what a technology lets people do.
+
+## The main arguments
+
+The framework treats these parts as influencing one another:
+
+- **The user,** including traits, passing states, motivations and mental
+  processes.
+- **The situation,** with its physical, social and technological sides.
+- **The device or platform,** its hardware, software and content.
+- **The behaviour** itself.
+- **Outcomes,** both expected and actual, which shape later use.
+
+## What it means
+
+The framework is a guide for asking why a certain kind of use occurs, for example
+when coding interview data about a teenager's group chats. It points towards
+treating media use as complex behaviour rather than simply as screen time.
+
+## Read the paper
+
+- [Published chapter](https://doi.org/10.1007/978-3-030-45002-1_15)
+
+## Abstract
+
+In an increasingly digitally connected world researchers have sought to
+understand behaviour associated with digital communications media. We argue that
+a more consistent conceptualisation of media use behaviour and its etiological
+foundations is a necessary basis for research in this regard to progress. To this
+end, through the adoption of an affordances approach, we propose the Media Use
+Behaviour Conceptual Framework to describe the reciprocal relations between users
+(described in relation to personal characteristics and cognitive factors), the
+situations (consisting of social, physical, and technological dimensions) in
+which they use media, their media use behaviour, and the outcomes (both realised
+and expected) of this behaviour. This framework seeks to integrate the
+behaviourist and cognitivist approaches to action and, additionally,
+acknowledges the socially constructed and deterministic role of media in action.
+It is argued that such a framework will provide a useful basis upon which
+researchers can consider various individual differences in observed media use
+behaviours and associated outcomes and, importantly, understand why particular
+media use behaviours occur.
+
+## Citation
+
+Parry, D. A., & Le Roux, D. B. (2020). Introducing the media use behaviour conceptual framework. In M. Hattingh, M. Matthee, H. Smuts, I. Pappas, Y. K. Dwivedi, & M. Mäntymäki (Eds.), *Responsible design, implementation and use of information and communication technology* (pp. 175–186). Springer. <https://doi.org/10.1007/978-3-030-45002-1_15>

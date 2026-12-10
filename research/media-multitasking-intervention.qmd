@@ -1,0 +1,83 @@
+---
+title: "Can cutting down on phone multitasking improve attention?"
+description-meta: "A four-week self-regulation intervention made students more aware of their phone use, but did not improve their performance on tests of cognitive control."
+author: ["Douglas A. Parry", "Daniel B. Le Roux", "Jason R. Bantjes"]
+date: 2020-03-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Testing the feasibility of a media multitasking self-regulation intervention for students: Behaviour change, attention, and self-perception"
+  container-title: "Computers in Human Behavior"
+  volume: 104
+  page: "106182"
+  doi: 10.1016/j.chb.2019.106182
+  url: https://doi.org/10.1016/j.chb.2019.106182
+google-scholar: true
+---
+
+A mixed-methods feasibility study in *Computers in Human Behavior*.
+
+## Overview
+
+Heavy media multitasking has been linked to weaker control of attention. We
+tested whether students who multitask a lot would benefit from managing it
+themselves. For four weeks, an intervention group used the app Forest to track
+their phone use, aim for no more than 90 minutes a day and block use for set
+periods. A control group carried on as usual. We tested both groups before and
+after, and interviewed some participants.
+
+## Key findings
+
+- **Phone use stayed low on average.** Participants averaged less than the daily
+  target, although few met it every day.
+- **No gains on the tests.** There was no effect on tasks measuring working
+  memory, inhibition, sustained attention or task switching.
+- **No gains in self-reports either.** Those in the intervention group reported
+  slightly more difficulty switching attention than the control group.
+- **Awareness grew.** Interviewees said they were surprised by their own habits
+  and found more chances to do one thing at a time.
+- **Few wanted to carry on** with the app and the limit as designed.
+
+## What it means
+
+Changing behaviour for a while is not the same as changing cognitive ability.
+Self-regulation of this kind may help people focus in the moment, which is worth
+testing directly, but we found no evidence that it improves attention more
+generally.
+
+## Limitations
+
+The sample was small and came from one university. Only phone use was targeted,
+media multitasking itself was not measured during the intervention, and four
+weeks may be too short for changes in cognitive control.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1016/j.chb.2019.106182)
+- [Preregistration](https://osf.io/u64td/)
+
+## Abstract
+
+Media multitasking has been associated with a number of adverse cognitive,
+psychosocial, and functional outcomes. In particular, associations between media
+multitasking and the executive or cognitive control processes theorised to
+underlie the execution of goal-directed behaviour have been shown. In response
+to calls for investigations considering the remedial efficacy of interventions
+targeting media multitasking and related cognitive effects, the present study
+investigates the feasibility of a self-regulation based media multitasking
+intervention for a student population. Through a mixed-methods study involving a
+between-subjects, pre/post experimental design, usage tracking, and follow-up
+interviews, four feasibility dimensions were investigated: demand,
+implementation, acceptability, and efficacy. The findings indicate, firstly,
+that a greater cognisance of media behaviour is key to behaviour change and
+goal-alignment, secondly, that such behavioural changes were perceived to enable
+more instances of single-tasking, goal-oriented task-execution and, as a result,
+engender state-level changes in attentional strategies and, thirdly, that
+short-term behavioural changes do not necessarily imply trait-level changes in
+cognitive functioning. Key implications for media-effects research in general
+and, more specifically, for research concerning media-related interference are
+discussed.
+
+## Citation
+
+Parry, D. A., Le Roux, D. B., & Bantjes, J. R. (2020). Testing the feasibility of a media multitasking self-regulation intervention for students: Behaviour change, attention, and self-perception. *Computers in Human Behavior, 104*, Article 106182. <https://doi.org/10.1016/j.chb.2019.106182>

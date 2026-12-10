@@ -1,0 +1,78 @@
+---
+title: "Should lecture halls have a side for devices and a side without?"
+description-meta: "We tried a split-class device policy for one course. Students welcomed the choice and became more aware of their media use, with some drawbacks."
+author: ["Douglas A. Parry", "Daniel B. Le Roux", "Laurenz A. Cornelissen"]
+date: 2020-08-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Managing in-lecture media use: The feasibility and value of a split-class policy"
+  container-title: "Journal of Computing in Higher Education"
+  volume: 32
+  issue: 2
+  page: "261-281"
+  doi: 10.1007/s12528-019-09232-z
+  url: https://doi.org/10.1007/s12528-019-09232-z
+google-scholar: true
+---
+
+A mixed-methods study in the *Journal of Computing in Higher Education*.
+
+## Overview
+
+Banning devices from lectures loses their benefits, but allowing them without
+limits can distract users and those around them. We tried a middle way in a
+final-year course of 67 students. One side of the lecture theatre was for people
+using devices and the other for people who were not, and students chose at the
+start of each lecture.
+
+## Key findings
+
+- **Students welcomed the choice.** Focus groups valued deciding for themselves
+  and being shielded from other people's screens.
+- **It prompted reflection.** Choosing a side made some students think about how
+  they used their devices.
+- **Switching sides went with lower marks.** Those who moved between sides scored
+  lower than those who mostly stayed put, but they also had lower marks before
+  the course, so the difference cannot be put down to switching.
+- **There were drawbacks.** Some saw the device side as permission to do
+  anything, and some on the other side were distracted by messages they could not
+  check.
+
+## What it means
+
+A split class looks workable and can raise awareness without a ban. Students
+said habits were already set by final year, so the policy may do more for those
+in their first year.
+
+## Limitations
+
+This was one course with small groups and no comparison class. Device use itself
+was not measured, and the layout of the room will not always allow such a split.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1007/s12528-019-09232-z)
+
+## Abstract
+
+High levels of digital media use have become a feature of university lectures.
+While certainly capable of supporting learning outcomes, studies indicate that,
+when media use is off-task, it presents as a disruption, distracting both users
+and those around them from academic tasks. In this study an exploratory,
+mixed-methods assessment of a media use policy for a semester-long course is
+presented. This policy divided the lecture theatre into two sections, one for
+those who wished to use digital devices and one for those who did not. Such a
+policy empowered students to leverage the value of media, if desired, while
+affording those who wished not to use media, or be disrupted by their peers’ use
+of media, a degree of protection from distracting cues. Findings indicate that
+those who consistently selected the same side performed better than those who
+moved from side to side. Two post-course focus groups revealed that, while having
+some limitations, the policy was well received by the participants and
+heightened their awareness of the possible distractions of off-task media use,
+enabling them to identify and maintain a strategy for their in-lecture
+attentional allocation and behaviour.
+
+## Citation
+
+Parry, D. A., Le Roux, D. B., & Cornelissen, L. A. (2020). Managing in-lecture media use: The feasibility and value of a split-class policy. *Journal of Computing in Higher Education, 32*(2), 261–281. <https://doi.org/10.1007/s12528-019-09232-z>
