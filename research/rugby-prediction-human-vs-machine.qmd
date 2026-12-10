@@ -1,0 +1,71 @@
+---
+title: "Can a machine predict rugby results as well as people can?"
+description-meta: "A random forest model and two crowd-based prediction platforms were compared on all 48 matches of the 2015 Rugby World Cup."
+author: ["Arnu Pretorius", "Douglas A. Parry"]
+date: 2016-09-26
+date-format: "MMMM YYYY"
+citation:
+  type: paper-conference
+  title: "Human decision making and artificial intelligence: A comparison in the domain of sports prediction"
+  container-title: "Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists"
+  publisher: "ACM"
+  page: "1-10"
+  doi: 10.1145/2987491.2987493
+  url: https://doi.org/10.1145/2987491.2987493
+google-scholar: true
+---
+
+A prediction study in the proceedings of the SAICSIT 2016 conference.
+
+## Overview
+
+People predict sports results with plenty of knowledge but also with well-known
+biases. We built a machine learning model (a random forest) from past match
+data, retrained it after each game and used it to predict the 2015 Rugby World
+Cup. We compared it with the combined predictions on SuperBru, a prediction
+league, and OddsPortal, which collects bookmakers' odds.
+
+## Key findings
+
+- **Similar accuracy.** The model picked the winner in 43 of 48 matches (90%).
+  SuperBru and OddsPortal each picked 41 (85%). The difference was not
+  statistically significant.
+- **More cautious probabilities.** The model's estimates usually sat closer to
+  even odds than those of the two platforms.
+- **Smaller betting losses.** In a simulation starting with R100, all three
+  approaches ended up losing money, but the model lost far less than the others.
+
+## What it means
+
+A model working from limited data, and ignoring much of what fans think matters,
+was not clearly outperformed by the pooled judgement of many people.
+
+## Read the paper
+
+- [Published paper](https://doi.org/10.1145/2987491.2987493)
+
+## Abstract
+
+Artificial intelligence (AI) research has become prominent in both academia and
+industry. With this, an interest in AI’s ability to make sound decisions when
+compared to human decision making has grown. Predicting the outcome of sporting
+events has traditionally been seen as a difficult task, due to the complex
+relationships between variables of interest. Attempts to make accurate
+predictions are fraught with biases owing to the bounded rationality within
+which human decision making functions. This study puts forward the position
+that an AI approach using machine learning will yield a comparable level of
+accuracy. A random forest classification algorithm was employed to predict
+match outcomes in the 2015 Rugby World Cup. The performance of this model was
+compared to aggregate results from SuperBru and OddsPortal. The machine learning
+based system achieved an accuracy of 89.58% with 95%-CI (77.83, 95.47) vs.
+85.42% with 95%-CI (72.83, 92.75) for the platforms. These results indicate that
+for rugby, over the limited period of a specific tournament, the evidence was
+not strong enough to suggest that a human agent is superior in terms of accuracy
+when predicting match outcomes compared to a machine learning approach, at a
+significance level α = 0.05. However, the model was better able to estimate
+probabilities as measured by monetary winnings from betting rounds compared to
+the two platforms.
+
+## Citation
+
+Pretorius, A., & Parry, D. A. (2016). Human decision making and artificial intelligence: A comparison in the domain of sports prediction. In *Proceedings of the Annual Conference of the South African Institute of Computer Scientists and Information Technologists* (pp. 1–10). ACM. <https://doi.org/10.1145/2987491.2987493>

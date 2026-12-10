@@ -1,0 +1,77 @@
+---
+title: "Does it matter who is using media in lectures, or why?"
+description-meta: "A survey of 194 undergraduates testing whether demographics or reasons for use change the link between media use in lectures and marks."
+author: ["Douglas A. Parry", "Daniel B. le Roux"]
+date: 2018-07-10
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "In-lecture media use and academic performance: Investigating demographic and intentional moderators"
+  container-title: "South African Computer Journal"
+  volume: 30
+  issue: 1
+  page: "85-107"
+  doi: 10.18489/sacj.v30i1.434
+  url: https://doi.org/10.18489/sacj.v30i1.434
+google-scholar: true
+---
+
+A survey study in the *South African Computer Journal*.
+
+## Overview
+
+This article extends our earlier
+[conference paper](https://doi.org/10.1145/2987491.2987498), using the same survey of 194
+undergraduates. We asked whether the link between media use in lectures and
+marks depends on who the student is, or on whether they use media for study or
+for social and entertainment purposes.
+
+## Key findings
+
+- **Frequent use.** Students reported about 16 instances of media use per
+  lecture on average, led by instant messaging and social networks.
+- **More use went with lower marks,** and only instant messaging and social
+  networking were individually linked to them.
+- **Demographics did not predict how much students used media.**
+- **Gender differed on one measure.** Overall use was linked to lower marks for
+  women but not for men, although messaging and social networking were
+  negatively related to marks for both.
+- **Reasons for use added little.** Whether use was mainly for study or for fun
+  explained almost nothing beyond how often it happened.
+
+## What it means
+
+Using a device for something study-related is not the same as staying on task.
+A work-related message can still pull attention away from the lecture.
+
+## Limitations
+
+Media use and marks were self-reported, nearly all students were in arts and
+social science courses, and only five kinds of media were covered. The data
+cannot show whether media use lowers marks or weaker students use media more.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.18489/sacj.v30i1.434)
+
+## Abstract
+
+The growing prevalence of continuous media use among university students in
+lecture environments has potential for detrimental effects. In this study we
+investigate the relationships between in-lecture media use and academic
+performance. Previous studies have shown that students frequently engage with
+digital media whilst in university lectures. Moreover, multitasking imposes
+cognitive costs detrimental to learning and task execution. We propose,
+accordingly, that the constant distractions created by digital media, interrupt
+the thought and communication processes of students during lectures and,
+subsequently, obstruct their ability to learn. To test this proposition we
+conducted a survey-based empirical investigation of digital media use and
+academic performance among undergraduate university students. A significant
+negative correlation was found between the number of in-lecture media use
+instances and academic performance. Furthermore, this effect was found to be
+pervasive independent of individual demographic factors and the intention with
+which a medium was used.
+
+## Citation
+
+Parry, D. A., & Le Roux, D. B. (2018). In-lecture media use and academic performance: Investigating demographic and intentional moderators. *South African Computer Journal, 30*(1), 85–107. <https://doi.org/10.18489/sacj.v30i1.434>

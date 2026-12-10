@@ -1,0 +1,80 @@
+---
+title: "Do students use their phones in class even when they think they shouldn't?"
+description-meta: "A survey of 1,678 students on media use during lectures, what they believe about it and what prompts it."
+author: ["Daniel B. le Roux", "Douglas A. Parry"]
+date: 2017-11-18
+date-format: "MMMM YYYY"
+citation:
+  type: chapter
+  title: "A new generation of students: Digital media in academic contexts"
+  container-title: "ICT education"
+  editor:
+    - "Janet Liebenberg"
+    - "Stefan Gruner"
+  publisher: "Springer"
+  page: "19-36"
+  doi: 10.1007/978-3-319-69670-6_2
+  url: https://doi.org/10.1007/978-3-319-69670-6_2
+google-scholar: true
+---
+
+A survey study published as a chapter in *ICT Education*.
+
+## Overview
+
+Universities increasingly build digital devices into teaching, with less
+thought for what else students do on them. We surveyed 1,678 students at a South
+African university about their media use during lectures, what they believed
+about it and what prompted it.
+
+## Key findings
+
+- **Off-task use is the norm.** Instant messaging was used most, and the pattern
+  was broadly similar across demographic groups.
+- **Beliefs and behaviour often part ways.** Many students who thought phone use
+  in lectures was unacceptable, or bad for their studies, did it anyway.
+- **Beliefs still matter.** Students who found it acceptable used their phones
+  more. Believing that it harmed their studies was only weakly linked to using
+  them less.
+- **Notifications are the main trigger,** followed by boredom and wanting to
+  chat with friends.
+- **Discouragement made no detectable difference.** How often lecturers or
+  classmates discouraged phones did not predict how much students used them.
+- **A very small link with marks.** More use in lectures went with slightly
+  lower self-reported performance.
+
+## What it means
+
+Blended learning should be planned with attention in mind, which may mean
+limiting media use in some settings. Rules imposed from above are unlikely to
+change much on their own.
+
+## Read the paper
+
+- [Published chapter](https://doi.org/10.1007/978-3-319-69670-6_2)
+
+## Abstract
+
+The growing presence of digital media in the lives of university students
+signals a change in how use of such media in educational contexts should be
+viewed. Institutional focus on technologically mediated education and the
+promotion of blended learning initiatives further serve to encourage media use
+in academic settings. Scant attention has been afforded to the potential
+negative consequences arising from heightened media engagement. This is
+especially the case in areas of study where technological artifacts are often
+the medium and the subject of interest, for instance the computer and
+information sciences. In this study a survey methodology (n=1 678) is employed
+to investigate students’ use of media, as well as the behavioural beliefs, norms
+and motivators surrounding such use. Findings suggest that demographic factors
+are irrelevant as predictors of media use — off-task media use during lectures
+is the norm for all students. Furthermore, no link has been found between
+institutional attempts to curb off-task media use and changes in students’
+behaviour. In terms of beliefs, our findings suggest that even students who
+believe use in academic contexts to be unacceptable, still frequently engage in
+media use in such contexts. While we acknowledge the value of, and certainly
+encourage continued blended learning initiatives, our findings raise a red flag
+regarding their implementation.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2017). A new generation of students: Digital media in academic contexts. In J. Liebenberg & S. Gruner (Eds.), *ICT education* (pp. 19–36). Springer. <https://doi.org/10.1007/978-3-319-69670-6_2>

@@ -1,0 +1,71 @@
+---
+title: "Does in-lecture media use hurt marks in every subject?"
+description-meta: "A survey of 1,678 students found that the link between media use in lectures and academic performance differed between faculties."
+author: ["Daniel B. le Roux", "Douglas A. Parry"]
+date: 2017-12-01
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "In-lecture media use and academic performance: Does subject area matter?"
+  container-title: "Computers in Human Behavior"
+  volume: 77
+  page: "86-94"
+  doi: 10.1016/j.chb.2017.08.030
+  url: https://doi.org/10.1016/j.chb.2017.08.030
+google-scholar: true
+---
+
+A literature review and survey study in *Computers in Human Behavior*.
+
+## Overview
+
+Studies often report that students who use media during lectures get lower
+marks, but rarely ask whether this differs between subjects. We reviewed 35
+earlier studies and then surveyed 1,678 students at a South African university,
+comparing the five faculties with the most respondents.
+
+## Key findings
+
+- **A gap in earlier work.** Studies mostly sampled social science students or
+  did not say what their participants studied.
+- **A weak link overall.** Across the five faculties, more media use in lectures
+  went with slightly lower marks.
+- **Clearest in Arts and Social Sciences.** In-lecture use was negatively related
+  to marks there, and the link differed significantly from those in Economic and
+  Management Sciences, Engineering, and Medicine and Health Sciences.
+- **Little sign of it elsewhere.** Overall in-lecture use did not predict marks
+  in the other faculties, although in-lecture social media use did, weakly, in
+  Natural Science.
+
+## What it means
+
+Findings from social science students should not be assumed to apply to all
+students. The difference may lie in how students think, in what is being taught
+or in how it is assessed. Our study could not tell these apart.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1016/j.chb.2017.08.030)
+
+## Abstract
+
+The current generation of university students display an increasing propensity
+for media multitasking behaviour with digital devices such as laptops, tablets
+and smartphones. A growing body of empirical evidence has shown that this
+behaviour is associated with reduced academic performance. In this study it is
+proposed that the subject area within which an individual is situated may
+influence the relationship between media multitasking and academic performance.
+This proposition is evaluated, firstly, by means of a meta-review of prior
+studies in this area and, secondly, through a survey-based study of 1678
+students at a large university in South Africa. Our findings suggest that little
+or no attention has been paid to variations between students from different
+subject areas in previous work and, based on our data, that subject area does
+influence the relationship between media use and academic performance. The study
+found that while a significant negative correlation exists between in-lecture
+media use and academic performance for students in the Arts and Social
+Sciences, the same pattern is not observable for students in the faculties of
+Engineering, Economic and Management Sciences, and Medical and Health Sciences.
+
+## Citation
+
+Le Roux, D. B., & Parry, D. A. (2017). In-lecture media use and academic performance: Does subject area matter? *Computers in Human Behavior, 77*, 86–94. <https://doi.org/10.1016/j.chb.2017.08.030>
