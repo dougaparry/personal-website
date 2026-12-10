@@ -1,12 +1,12 @@
 ---
 title: "Publications"
-description-meta: "Journal articles, book chapters and conference papers by Douglas A. Parry on digital media use, attention, measurement and well-being."
+description-meta: "Journal articles, book chapters, conference papers and research reports by Douglas A. Parry on digital media use, attention, measurement and well-being."
 toc: true
 toc-title: "Jump to year"
 ---
 
 ::: {.section-lead}
-Peer-reviewed articles, chapters, and papers
+Peer-reviewed articles, chapters and papers, and research reports
 :::
 
 A current list, including preprints, is available on my

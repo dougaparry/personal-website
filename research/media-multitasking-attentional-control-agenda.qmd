@@ -1,0 +1,76 @@
+---
+title: "Why are findings on media multitasking and attention so inconsistent?"
+description-meta: "A theoretical argument that studies of media multitasking have overlooked how attentional control varies within a person, with a research agenda."
+author: ["Elger Abrahamse", "Douglas A. Parry", "Daniel B. Le Roux", "Susanne E. Baumgartner"]
+date: 2026-09-04
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Media-multitasking and attentional control: A theory-driven research agenda"
+  container-title: "Cyberpsychology: Journal of Psychosocial Research on Cyberspace"
+  volume: 20
+  issue: 4
+  doi: 10.5817/CP2026-4-4
+  url: https://doi.org/10.5817/CP2026-4-4
+google-scholar: true
+---
+
+A theoretical article in *Cyberpsychology: Journal of Psychosocial Research on
+Cyberspace*.
+
+## Overview
+
+Does frequent media multitasking change how well we control our attention?
+Many studies have compared lighter and heavier multitaskers, yet their results
+still conflict. We argue that part of the problem lies in how attentional
+control has been understood and measured.
+
+## The main arguments
+
+- **Control is not a fixed amount.** How much effort a person puts into focusing
+  or switching depends on motivation and on what they have learned to expect.
+- **Standard tasks give a snapshot.** A single laboratory test cannot separate
+  what someone is able to do from what they chose to invest at that moment.
+- **Two things could change.** Multitasking might affect a person's capacity for
+  control, or how they decide when and how much to use it. The second is the
+  more plausible target.
+- **Several routes are worth testing.** These include constant preoccupation
+  with media, mental fatigue, altered weighing of effort against reward and
+  poorer learning of when control is needed.
+
+## What it means
+
+We propose a new generation of correlational studies built on theory about
+control, for example measuring performance when motivation is high. Promising
+mechanisms can then be tested causally. These are hypotheses: until they are
+tested, it remains unclear whether, when and for whom multitasking has lasting
+effects.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.5817/CP2026-4-4)
+
+## Abstract
+
+Mobile digital technologies provide ample incentives and opportunities for
+media-multitasking, and media consumption has become almost synonymous with
+media-multitasking as a result. Concerns have been raised about the potential
+sustained impact of media-multitasking on attentional control, and ample
+empirical studies have been devoted to this topic. However, recent reviews and
+meta-analyses demonstrate that cross-sectional outcomes on the relationship
+between media-multitasking and attentional control remain inconsistent and
+inconclusive. This obstructs theoretical advancement regarding sustained impact
+and, consequently, hinders clear insight into the question about whether, when,
+and for whom remedial interventions should be considered. In the current paper,
+we argue that extant research has suffered from a collective failure to
+consider relevant intra-individual variation in attentional control. We
+investigate the theoretical and methodological implications of this neglect for
+the study of sustained media-multitasking effects on attentional control,
+outlining the tenets of a theory-driven research agenda to guide a new
+generation of cross-sectional studies. These will be much needed in providing
+the evidence base to justify and inform more resource-intensive causal research
+in this field.
+
+## Citation
+
+Abrahamse, E., Parry, D. A., Le Roux, D. B., & Baumgartner, S. E. (2026). Media-multitasking and attentional control: A theory-driven research agenda. *Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 20*(4), Article 4. <https://doi.org/10.5817/CP2026-4-4>

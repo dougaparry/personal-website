@@ -1,0 +1,62 @@
+---
+title: "How digitally literate are people in Germany?"
+description-meta: "A survey of 1,191 adults in Germany on how confident they are in using devices, judging information, dealing with others and creating content."
+author: ["Philipp K. Masur", "Douglas A. Parry", "Jolanda Veldhuis", "Tilo Hartmann"]
+date: 2026-10-01
+date-format: "MMMM YYYY"
+citation:
+  type: report
+  title: "Digitale Kompetenz in Deutschland: Ergebnisse einer repräsentativen Befragung von 1.191 Menschen in Deutschland"
+  publisher: "Digital Literacy Hub, Vrije Universiteit Amsterdam"
+  doi: 10.71881/b700a1ee-6b44-418b-b94d-4049fa42d14c
+  url: https://doi.org/10.71881/b700a1ee-6b44-418b-b94d-4049fa42d14c
+google-scholar: true
+---
+
+A research report from the Digital Literacy Hub at Vrije Universiteit Amsterdam,
+written in German with an English summary.
+
+## Overview
+
+We asked 1,191 adults, representative of Germany by age, gender, education and
+region, how confident they feel in a wide range of digital situations. The
+report covers four competencies (operating devices, evaluating information,
+dealing with others and creating content) across seven areas, from privacy to
+generative AI.
+
+## Key findings
+
+- **Most people get by,** although about one in seven feel unsure in almost all
+  the situations we asked about.
+- **Algorithms and generative AI are weakest.** People feel most confident
+  protecting their privacy and handling computers and the internet.
+- **Use runs ahead of know-how.** 66% had used generative AI, but only 18% knew
+  how to connect it to other apps.
+- **Concern runs ahead of skill.** 81% saw disinformation as a serious threat,
+  but only 38% could do a reverse image search.
+- **Clear divides.** Younger people, the more highly educated and men score
+  higher, and the age gap is widest for algorithms and AI.
+- **Competence is not protection.** More skilled people felt hardly less
+  burdened by digital life.
+
+## What it means
+
+Support should focus on algorithms and AI, on creating as well as consuming and
+on practical tools for acting on risks. Building competence alone is unlikely to
+replace the regulation of platforms.
+
+## Limitations
+
+The scores reflect people's own judgement, not tested skills. The survey was run
+online, so people who rarely or never use the internet are missing, and it
+cannot show cause and effect.
+
+## Read the report
+
+- [Report (open access, in German)](https://doi.org/10.71881/b700a1ee-6b44-418b-b94d-4049fa42d14c)
+- [Data, questionnaire and code](https://doi.org/10.5281/zenodo.23103661)
+- [Digital Literacy Hub](https://digitalliteracyhub.nl)
+
+## Citation
+
+Masur, P. K., Parry, D. A., Veldhuis, J., & Hartmann, T. (2026). *Digitale Kompetenz in Deutschland: Ergebnisse einer repräsentativen Befragung von 1.191 Menschen in Deutschland*. Digital Literacy Hub, Vrije Universiteit Amsterdam. <https://doi.org/10.71881/b700a1ee-6b44-418b-b94d-4049fa42d14c>

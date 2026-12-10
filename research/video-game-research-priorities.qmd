@@ -1,0 +1,72 @@
+---
+title: "What should video game research prioritise?"
+description-meta: "Experts from universities, industry, policy and civil society ranked the priorities for video game research and discussed how to act on them."
+author: ["Sabrina F. Norwood", "Nick Ballou", "Tamás A. Földes", "Thomas Hakman", "Karen Mansfield", "Matti Vuorre", "Yasmin AlJedawi", "David A. Ellis", "Peter J. Etchells", "George Farmer", "Christopher J. Ferguson", "James D. Ivory", "Linda K. Kaye", "Maxime Larrieu", "Rune K. L. Nielsen", "Douglas A. Parry", "Andrew B. Pattison", "Thorsten Quandt", "Monta Reinfelde", "Hans Rocha IJzerman", "David Sweeney", "Justin Thomas", "Leon Y. Xiao", "Andrew K. Przybylski"]
+date: 2026-11-14
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Persistent priorities in video game research: A cross-sector benchmark for coordinated progress"
+  container-title: "Global Perspectives in Communication"
+  volume: 1
+  issue: 4
+  page: "wpag020"
+  doi: 10.1093/gpcomm/wpag020
+  url: https://doi.org/10.1093/gpcomm/wpag020
+google-scholar: true
+---
+
+A research report in *Global Perspectives in Communication*.
+
+## Overview
+
+Researchers study video games, but companies hold much of the data, and
+policymakers and civil society organisations act on the findings. We asked
+experts from these groups what should come first. They ranked priorities in two
+rounds of online surveys (85 people, then 59), and 30 people met in a workshop
+to discuss practical next steps.
+
+## Key findings
+
+- **Leading priorities.** The workshop took up self-regulation and
+  co-regulation, child safety, harms and benefits, long-term effects and data
+  sharing.
+- **Four conditions for progress.** Discussions kept returning to stronger
+  evidence, better communication, more collaboration and greater literacy about
+  games and research.
+- **The problems are not new.** Calls for better data access and cooperation
+  have been made for years without lasting change.
+
+## What it means
+
+The difficulty is less in naming what is needed than in coordinating it: those
+who would bear the costs are often not those who would benefit. We offer a
+roadmap of actions, and a dated record from 2025 against which to measure
+progress.
+
+## Read the paper
+
+- [Published article (open access)](https://doi.org/10.1093/gpcomm/wpag020)
+- [Data and materials](https://osf.io/wmxbv)
+
+## Abstract
+
+Video game research increasingly depends on collaboration across sectors that
+generate, control, and interpret evidence about digital play. Many of the
+field’s recurring challenges have been recognized for years but remain
+unresolved. We examined which priorities remain salient within a heterogeneous
+expert panel and what barriers and possible routes forward emerge when they are
+considered through dialogue. Combining a modified Delphi procedure (n = 85
+round one; n = 59 round two) with an in-person World Café workshop (n = 30)
+across academia, industry, policy, civil society, and research funding
+organizations, we identified ranked priorities and four cross-cutting
+conditions for progress: strengthening evidence, improving communication,
+fostering collaboration, and building literacy. Rather than treating these as
+novel or as sector-wide consensus, we interpret their persistence as a
+continuing coordination problem. We present the findings as a dated 2025
+benchmark against which future progress, changing priorities, or continued
+inertia can be assessed.
+
+## Citation
+
+Norwood, S. F., Ballou, N., Földes, T. A., Hakman, T., Mansfield, K., Vuorre, M., AlJedawi, Y., Ellis, D. A., Etchells, P. J., Farmer, G., Ferguson, C. J., Ivory, J. D., Kaye, L. K., Larrieu, M., Nielsen, R. K. L., Parry, D. A., Pattison, A. B., Quandt, T., Reinfelde, M., . . . Przybylski, A. K. (2026). Persistent priorities in video game research: A cross-sector benchmark for coordinated progress. *Global Perspectives in Communication, 1*(4), Article wpag020. <https://doi.org/10.1093/gpcomm/wpag020>

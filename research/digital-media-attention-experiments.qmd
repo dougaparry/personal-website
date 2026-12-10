@@ -1,0 +1,78 @@
+---
+title: "What do experiments tell us about digital media and attention?"
+description-meta: "A scoping review of 108 experimental studies on digital media use and attention, and the questions they leave open."
+author: ["Wisnu Wiradhany", "Douglas A. Parry", "Susanne E. Baumgartner", "Mark R. Nieuwenstein"]
+date: 2026-10-26
+date-format: "MMMM YYYY"
+citation:
+  type: article-journal
+  title: "Digital media and attention: A scoping review of experimental methods, theories, and evidence"
+  container-title: "Canadian Journal of Experimental Psychology / Revue canadienne de psychologie expérimentale"
+  doi: 10.1037/cep0000425
+  url: https://doi.org/10.1037/cep0000425
+google-scholar: true
+---
+
+A scoping review in the *Canadian Journal of Experimental Psychology*, published
+online ahead of print.
+
+## Overview
+
+Claims that phones and social media are eroding our attention are common. We
+mapped how experiments have actually tested this, reviewing 92 articles that
+reported 108 studies with 11,811 participants, published from 2015 to 2025.
+
+## Key findings
+
+- **Mostly short-term and in the lab.** Most studies measured attention during
+  or just after exposure, usually in adults such as university students.
+- **Often a test of doing two things at once.** Many effects may reflect the
+  general cost of divided attention, not anything particular to digital media.
+- **Mixed results.** About half of all tests were statistically significant, and
+  fewer were when attention was measured after a delay.
+- **Hard to compare.** Studies defined both media use and attention in many
+  different ways, and about a third named no theory.
+- **Limited transparency.** Only about one in five studies was preregistered.
+
+## What it means
+
+This research says much more about distraction in the moment than about lasting
+change. The question behind public concern, whether everyday media use
+permanently weakens attention, is still largely unanswered. Answering it needs
+longer studies that test specific mechanisms.
+
+## Read the paper
+
+- [Published article](https://doi.org/10.1037/cep0000425)
+- [Preregistration](https://osf.io/vmcw4/)
+- [Data and code](https://osf.io/nd248)
+
+## Abstract
+
+There is widespread public concern about the potential impact of digital media
+use on attention, particularly how digital media use might compromise our
+ability to focus and sustain attention while performing a task. However,
+empirical research aimed at examining these effects is heterogeneous in terms of
+the types of digital media use and attention processes that are manipulated and
+tested. We conducted a scoping review of experimental and quasi-experimental
+studies on this topic to map the study designs used (Research Question [RQ]1);
+the exposures, outcomes, and populations studied (RQ2); the operationalizations
+and theoretical frameworks employed (RQ3); the mediators and moderators
+assessed (RQ4); and points of convergence or divergence. Across 92 articles
+(108 studies; Ntotal = 11,811), we found that most experiments assessed
+immediate performance changes under additional stimulation (e.g., dual-task
+interference or device presence), whereas relatively few studies investigated
+long-term changes in attentional functioning. Many observed effects may
+therefore reflect general costs associated with divided attention or
+multitasking rather than mechanisms unique to digital media. Furthermore, these
+studies operationalized these dual-task effects using a wide variety of outcome
+measures, which may capture partly distinct attentional processes and make
+findings difficult to compare across studies. We conclude that future research
+on the effects of digital media use on attention should more directly address
+the question that has motivated public concern: whether and under what
+conditions everyday digital media use produces enduring changes in attentional
+functioning.
+
+## Citation
+
+Wiradhany, W., Parry, D. A., Baumgartner, S. E., & Nieuwenstein, M. R. (2026). Digital media and attention: A scoping review of experimental methods, theories, and evidence. *Canadian Journal of Experimental Psychology / Revue canadienne de psychologie expérimentale*. Advance online publication. <https://doi.org/10.1037/cep0000425>

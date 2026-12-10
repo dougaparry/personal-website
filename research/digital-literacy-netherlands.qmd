@@ -1,0 +1,62 @@
+---
+title: "How digitally literate are people in the Netherlands?"
+description-meta: "A survey of 1,181 adults in the Netherlands on how confident they are in using devices, judging information, dealing with others and creating content."
+author: ["Philipp K. Masur", "Douglas A. Parry", "Jolanda Veldhuis", "Tilo Hartmann"]
+date: 2026-10-01
+date-format: "MMMM YYYY"
+citation:
+  type: report
+  title: "Digitale geletterdheid in Nederland: Resultaten van een representatief onderzoek onder 1181 mensen in Nederland"
+  publisher: "Digital Literacy Hub, Vrije Universiteit Amsterdam"
+  doi: 10.71881/c4200b8e-0e41-49ae-8bc2-aeeb6e363a09
+  url: https://doi.org/10.71881/c4200b8e-0e41-49ae-8bc2-aeeb6e363a09
+google-scholar: true
+---
+
+A research report from the Digital Literacy Hub at Vrije Universiteit Amsterdam,
+written in Dutch with an English summary.
+
+## Overview
+
+We asked 1,181 adults, representative of the Netherlands by age, gender,
+education and region, how confident they feel in a wide range of digital
+situations. The report covers four competencies (operating devices, evaluating
+information, dealing with others and creating content) across seven areas, from
+privacy to generative AI.
+
+## Key findings
+
+- **Most people get by,** although about one in ten feel unsure in almost all
+  the situations we asked about.
+- **Algorithms and generative AI are weakest.** People feel most capable with
+  computers, the internet and privacy.
+- **Use runs ahead of know-how.** 72% had used generative AI, but only 21% knew
+  how to connect it to other apps.
+- **Concern runs ahead of skill.** 87% saw disinformation as a threat to
+  society, but only 33% could do a reverse image search.
+- **Clear divides.** Younger and more highly educated people score higher, and
+  the age gap is widest for generative AI.
+- **Competence is not protection.** More skilled people felt hardly less
+  burdened by digital life.
+
+## What it means
+
+Support should focus on algorithms and AI, on creating as well as consuming and
+on practical tools for acting on risks. Education alone is unlikely to replace
+the regulation of platforms.
+
+## Limitations
+
+The scores reflect people's own judgement, not tested skills. The survey was run
+online, so people who rarely or never use the internet are missing, and it
+cannot show cause and effect.
+
+## Read the report
+
+- [Report (open access, in Dutch)](https://doi.org/10.71881/c4200b8e-0e41-49ae-8bc2-aeeb6e363a09)
+- [Data, questionnaire and code](https://doi.org/10.5281/zenodo.23103661)
+- [Digital Literacy Hub](https://digitalliteracyhub.nl)
+
+## Citation
+
+Masur, P. K., Parry, D. A., Veldhuis, J., & Hartmann, T. (2026). *Digitale geletterdheid in Nederland: Resultaten van een representatief onderzoek onder 1181 mensen in Nederland*. Digital Literacy Hub, Vrije Universiteit Amsterdam. <https://doi.org/10.71881/c4200b8e-0e41-49ae-8bc2-aeeb6e363a09>
